@@ -1,18 +1,18 @@
 {
-  "updated_at_kst": "2026-12-17 15:09 KST",
+  "updated_at_kst": "2026-12-18 02:53 KST",
   "channel": {
     "id": "UCI7BTquSg9OAoG6SMdoMA8g",
     "name": "고요의 한 문장",
     "handle": "@goyo_oneline",
     "url": "https://www.youtube.com/channel/UCI7BTquSg9OAoG6SMdoMA8g",
-    "subscribers": 3,
-    "total_views": 79,
-    "video_count": 3,
-    "today_sub_delta": 0,
-    "today_view_delta": 0
+    "subscribers": 4,
+    "total_views": 292,
+    "video_count": 4,
+    "today_sub_delta": 1,
+    "today_view_delta": 213
   },
   "automation": {
-    "used_scriptures": 3,
+    "used_scriptures": 4,
     "total_scriptures": 100,
     "shorts_schedule": "매일 오후 7:00 KST",
     "longform_schedule": "매주 일요일 오후 8:00 KST"
@@ -25,15 +25,39 @@
       "videos": 3,
       "sub_delta": 0,
       "view_delta": 0
+    },
+    {
+      "date": "2026-12-18",
+      "subscribers": 4,
+      "views": 292,
+      "videos": 4,
+      "sub_delta": 1,
+      "view_delta": 213
     }
   ],
   "videos": [
+    {
+      "video_id": "dK53Iq9tWXk",
+      "title": "다 쏟아부은 밤, 문득 찾아온 공허함을 건너는 법",
+      "mode": "shorts",
+      "duration_sec": 32,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "privacy_status": "private",
+      "published_at_kst": "2026-12-18 01:24",
+      "thumbnail": "https://i9.ytimg.com/vi/dK53Iq9tWXk/hqdefault.jpg?sqp=CMjBkNkG&rs=AOn4CLBihNjUQv8b4p4AsZuYPeKHPUDaCg",
+      "url": "https://youtube.com/shorts/dK53Iq9tWXk",
+      "scripture_sources": [
+        "증지부(앙굿따라 니까야) 세상의 여덟 가지 바람"
+      ]
+    },
     {
       "video_id": "nbMSXya0o-g",
       "title": "아무 일도 없던 것처럼 하루를 마무리하고 싶을 때",
       "mode": "shorts",
       "duration_sec": 28,
-      "views": 0,
+      "views": 15,
       "likes": 0,
       "comments": 0,
       "privacy_status": "public",
@@ -49,7 +73,7 @@
       "title": "서운함에 잠 못 드는 밤, 억울한 마음을 씻어내는 지혜",
       "mode": "shorts",
       "duration_sec": 55,
-      "views": 55,
+      "views": 134,
       "likes": 5,
       "comments": 1,
       "privacy_status": "public",
@@ -65,8 +89,8 @@
       "title": "열심히 살았는데 왜 마음은 공허할까요",
       "mode": "shorts",
       "duration_sec": 52,
-      "views": 24,
-      "likes": 2,
+      "views": 143,
+      "likes": 6,
       "comments": 1,
       "privacy_status": "public",
       "published_at_kst": "2026-12-17 12:57",
