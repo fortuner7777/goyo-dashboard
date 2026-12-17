@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0D1219" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="고요 대시보드" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="apple-touch-icon" href="./icon.jpg" />
+  <link rel="icon" type="image/jpeg" href="./icon.jpg" />
+  <title>고요의 한 문장 — 채널 대시보드</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+
+  <style>
+    :root {
+      --bg: #0D1219;
+      --surface: #141B26;
+      --surface-soft: #1A2331;
+      --line: rgba(235, 224, 204, 0.11);
+      --text: #EFEAE0;
+      --muted: #8E9AA9;
+      --gold: #E6C782;
+      --jade: #7EC8A4;
+      --rose: #E08B8B;
+      --serif: "Gowun Batang", Georgia, serif;
+      --sans: "Noto Sans KR", -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 82% -8%, rgba(230, 199, 130, 0.09), transparent 44%), var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+      padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+    }
+
+    .wrap {
+      max-width: 520px;
+      margin: 0 auto;
+      padding: 20px 16px 48px;
+    }
+
+    /* Header */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .avatar {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1.5px solid rgba(230, 199, 130, 0.45);
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-family: var(--serif);
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin: 0;
+      color: var(--text);
+    }
+
+    .brand-handle {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .sync-box {
+      text-align: right;
+      font-size: 0.72rem;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    .sync-dot {
+      display: inline-block;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--jade);
+      margin-right: 5px;
+      vertical-align: middle;
+    }
+
+    /* Hero KPI Ledger */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .kpi {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 16px 15px;
+    }
+
+    .kpi-label {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .kpi-value {
+      font-family: var(--serif);
+      font-size: 1.95rem;
+      font-weight: 700;
+      line-height: 1.1;
+      font-variant-numeric: tabular-nums;
+      color: var(--text);
+    }
+
+    .delta {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      margin-top: 9px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .delta.up {
+      background: rgba(126, 200, 164, 0.14);
+      color: var(--jade);
+    }
+
+    .delta.flat {
+      background: rgba(142, 154, 169, 0.13);
+      color: var(--muted);
+    }
+
+    .delta.down {
+      background: rgba(224, 139, 139, 0.15);
+      color: var(--rose);
+    }
+
+    .sub-strip {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 10px;
+      padding: 12px 15px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      font-size: 0.82rem;
+    }
+
+    .sub-strip strong {
+      color: var(--gold);
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Section */
+    .section {
+      margin-top: 22px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 16px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .section-title {
+      font-family: var(--serif);
+      font-size: 1.02rem;
+      font-weight: 700;
+      margin: 0;
+      color: var(--text);
+    }
+
+    .tabs {
+      display: inline-flex;
+      background: var(--bg);
+      padding: 3px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+    }
+
+    .tab-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-family: var(--sans);
+      font-size: 0.76rem;
+      font-weight: 500;
+      padding: 5px 10px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+
+    .tab-btn.active {
+      background: var(--surface-soft);
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    .chart-box {
+      position: relative;
+      height: 195px;
+      width: 100%;
+    }
+
+    .daily-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 14px;
+      font-size: 0.8rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .daily-table th {
+      text-align: left;
+      color: var(--muted);
+      font-weight: 500;
+      padding: 6px 4px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .daily-table th:not(:first-child),
+    .daily-table td:not(:first-child) {
+      text-align: right;
+    }
+
+    .daily-table td {
+      padding: 8px 4px;
+      border-bottom: 1px solid rgba(235, 224, 204, 0.05);
+      color: var(--text);
+    }
+
+    .delta-inline-up { color: var(--jade); font-weight: 600; }
+    .delta-inline-flat { color: var(--muted); }
+    .delta-inline-down { color: var(--rose); font-weight: 600; }
+
+    /* Video Controls & List */
+    .filter-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+
+    .video-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .video-card {
+      display: flex;
+      gap: 11px;
+      padding: 10px;
+      border-radius: 13px;
+      background: rgba(13, 18, 25, 0.55);
+      border: 1px solid var(--line);
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .video-card:active {
+      background: var(--surface-soft);
+    }
+
+    .thumb-wrap {
+      position: relative;
+      width: 72px;
+      height: 92px;
+      border-radius: 9px;
+      overflow: hidden;
+      flex-shrink: 0;
+      background: #0A0E14;
+    }
+
+    .thumb-wrap.longform {
+      width: 104px;
+      height: 62px;
+      align-self: center;
+    }
+
+    .thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .mode-pill {
+      position: absolute;
+      bottom: 5px;
+      left: 5px;
+      font-size: 0.64rem;
+      font-weight: 600;
+      padding: 2px 6px;
+      border-radius: 5px;
+      background: rgba(13, 18, 25, 0.82);
+      color: var(--gold);
+    }
+
+    .video-meta {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .video-title {
+      font-size: 0.9rem;
+      font-weight: 600;
+      line-height: 1.38;
+      color: var(--text);
+      margin: 0;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .video-source {
+      font-size: 0.74rem;
+      color: var(--gold);
+      margin-top: 4px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .video-stats {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 7px;
+      font-size: 0.77rem;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+      flex-wrap: wrap;
+    }
+
+    .video-stats .views-strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    /* Scripture DB progress */
+    .progress-bar {
+      width: 100%;
+      height: 7px;
+      background: var(--bg);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-top: 10px;
+      border: 1px solid var(--line);
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #B89858, var(--gold));
+      border-radius: 999px;
+      transition: width 0.5s ease;
+    }
+
+    .auto-meta {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 10px;
+      font-size: 0.76rem;
+      color: var(--muted);
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .empty-msg {
+      text-align: center;
+      padding: 24px 12px;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    .footer-links {
+      margin-top: 24px;
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+
+    .footer-links a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" id="channelLink" href="https://www.youtube.com/@goyo_oneline" target="_blank" rel="noopener">
+        <img class="avatar" src="./icon.jpg" alt="고요의 한 문장" />
+        <div>
+          <h1 class="brand-title" id="channelName">고요의 한 문장</h1>
+          <div class="brand-handle" id="channelHandle">@goyo_oneline</div>
+        </div>
+      </a>
+      <div class="sync-box">
+        <div><span class="sync-dot"></span>자동 집계</div>
+        <div id="updatedAt">불러오는 중...</div>
+      </div>
+    </header>
+
+    <section class="hero-grid" aria-label="핵심 채널 지표">
+      <div class="kpi">
+        <div class="kpi-label">구독자</div>
+        <div class="kpi-value" id="kpiSubs">-</div>
+        <div class="delta flat" id="kpiSubsDelta">오늘 0명</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">누적 조회수</div>
+        <div class="kpi-value" id="kpiViews">-</div>
+        <div class="delta flat" id="kpiViewsDelta">오늘 0회</div>
+      </div>
+    </section>
+
+    <div class="sub-strip">
+      <span>업로드된 영상</span>
+      <span><strong id="kpiVideos">0</strong>편 <span style="color:var(--muted);font-size:0.76rem;" id="kpiBreakdown"></span></span>
+    </div>
+
+    <section class="section">
+      <div class="section-head">
+        <h2 class="section-title">일별 증감 추이</h2>
+        <div class="tabs" role="tablist">
+          <button class="tab-btn active" data-metric="subs" onclick="switchChart('subs')">구독자</button>
+          <button class="tab-btn" data-metric="views" onclick="switchChart('views')">조회수</button>
+        </div>
+      </div>
+      <div class="chart-box">
+        <canvas id="trendChart"></canvas>
+      </div>
+      <table class="daily-table" aria-label="최근 일별 기록">
+        <thead>
+          <tr>
+            <th>날짜</th>
+            <th>구독자 (증감)</th>
+            <th>조회수 (증감)</th>
+          </tr>
+        </thead>
+        <tbody id="dailyTableBody"></tbody>
+      </table>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2 class="section-title">영상별 성과</h2>
+        <div class="tabs">
+          <button class="tab-btn active" data-sort="latest" onclick="setSort('latest')">최신순</button>
+          <button class="tab-btn" data-sort="views" onclick="setSort('views')">조회수순</button>
+        </div>
+      </div>
+      <div class="filter-row">
+        <div class="tabs">
+          <button class="tab-btn active" data-filter="all" onclick="setFilter('all')">전체</button>
+          <button class="tab-btn" data-filter="shorts" onclick="setFilter('shorts')">쇼츠</button>
+          <button class="tab-btn" data-filter="longform" onclick="setFilter('longform')">롱폼</button>
+        </div>
+        <span style="font-size:0.75rem;color:var(--muted);" id="videoCountLabel"></span>
+      </div>
+      <div class="video-list" id="videoList"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head" style="margin-bottom:6px;">
+        <h2 class="section-title">자동화 & 경전 DB 현황</h2>
+        <span style="font-size:0.8rem;color:var(--gold);font-variant-numeric:tabular-nums;" id="scriptureCount">0 / 100</span>
+      </div>
+      <div class="progress-bar">
+        <div class="progress-fill" id="scriptureBar" style="width: 1%;"></div>
+      </div>
+      <div class="auto-meta">
+        <span id="shortsSched">쇼츠: 매일 오후 7:00 KST</span>
+        <span id="longSched">롱폼: 일요일 오후 8:00 KST</span>
+      </div>
+    </section>
+
+    <footer class="footer-links">
+      <a href="https://studio.youtube.com/channel/UCI7BTquSg9OAoG6SMdoMA8g" target="_blank" rel="noopener">YouTube Studio</a>
+      <span>·</span>
+      <a href="./privacy.html">개인정보처리방침</a>
+    </footer>
+  </div>
+
+  <script>
+    let STATE = null;
+    let currentMetric = "subs";
+    let currentSort = "latest";
+    let currentFilter = "all";
+    let chartInstance = null;
+
+    const fmt = (n) => Number(n || 0).toLocaleString("ko-KR");
+
+    function formatDeltaPill(el, delta, unit) {
+      el.classList.remove("up", "flat", "down");
+      if (delta > 0) {
+        el.classList.add("up");
+        el.textContent = `오늘 +${fmt(delta)}${unit}`;
+      } else if (delta < 0) {
+        el.classList.add("down");
+        el.textContent = `오늘 ${fmt(delta)}${unit}`;
+      } else {
+        el.classList.add("flat");
+        el.textContent = `오늘 변동 없음`;
+      }
+    }
+
+    function deltaInlineHtml(delta) {
+      if (delta > 0) return `<span class="delta-inline-up">(+${fmt(delta)})</span>`;
+      if (delta < 0) return `<span class="delta-inline-down">(${fmt(delta)})</span>`;
+      return `<span class="delta-inline-flat">(0)</span>`;
+    }
+
+    function renderChart() {
+      if (!STATE) return;
+      const snaps = STATE.daily_snapshots.slice(-14);
+      const labels = snaps.map((s) => s.date.slice(5).replace("-", "/"));
+      const deltaData = snaps.map((s) => currentMetric === "subs" ? s.sub_delta : s.view_delta);
+      const totalData = snaps.map((s) => currentMetric === "subs" ? s.subscribers : s.views);
+
+      const ctx = document.getElementById("trendChart").getContext("2d");
+      if (chartInstance) chartInstance.destroy();
+
+      chartInstance = new Chart(ctx, {
+        data: {
+          labels,
+          datasets: [
+            {
+              type: "bar",
+              label: currentMetric === "subs" ? "일별 구독자 증감" : "일별 조회수 증감",
+              data: deltaData,
+              backgroundColor: "rgba(126, 200, 164, 0.55)",
+              borderColor: "#7EC8A4",
+              borderWidth: 1,
+              borderRadius: 5,
+              yAxisID: "yDelta",
+              maxBarThickness: 22,
+            },
+            {
+              type: "line",
+              label: currentMetric === "subs" ? "누적 구독자" : "누적 조회수",
+              data: totalData,
+              borderColor: "#E6C782",
+              backgroundColor: "rgba(230, 199, 130, 0.14)",
+              borderWidth: 2,
+              pointRadius: 3.5,
+              pointBackgroundColor: "#E6C782",
+              tension: 0.3,
+              yAxisID: "yTotal",
+            },
+          ],
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          interaction: { mode: "index", intersect: false },
+          plugins: {
+            legend: {
+              labels: { color: "#9BA6B5", font: { size: 11, family: "Noto Sans KR" }, boxWidth: 10 },
+            },
+          },
+          scales: {
+            x: {
+              grid: { display: false },
+              ticks: { color: "#8E9AA9", font: { size: 11 } },
+            },
+            yTotal: {
+              position: "left",
+              beginAtZero: true,
+              grid: { color: "rgba(235, 224, 204, 0.07)" },
+              ticks: { color: "#E6C782", font: { size: 11 }, precision: 0 },
+            },
+            yDelta: {
+              position: "right",
+              beginAtZero: true,
+              grid: { drawOnChartArea: false },
+              ticks: { color: "#7EC8A4", font: { size: 11 }, precision: 0 },
+            },
+          },
+        },
+      });
+    }
+
+    function renderDailyTable() {
+      const tbody = document.getElementById("dailyTableBody");
+      const recent = [...STATE.daily_snapshots].reverse().slice(0, 7);
+      tbody.innerHTML = recent.map((r) => `
+        <tr>
+          <td>${r.date.slice(5)}</td>
+          <td>${fmt(r.subscribers)} ${deltaInlineHtml(r.sub_delta)}</td>
+          <td>${fmt(r.views)} ${deltaInlineHtml(r.view_delta)}</td>
+        </tr>
+      `).join("");
+    }
+
+    function renderVideos() {
+      const listEl = document.getElementById("videoList");
+      let vids = [...(STATE.videos || [])];
+      if (currentFilter !== "all") {
+        vids = vids.filter((v) => v.mode === currentFilter);
+      }
+      if (currentSort === "views") {
+        vids.sort((a, b) => b.views - a.views);
+      } else {
+        vids.sort((a, b) => (b.published_at_kst || "").localeCompare(a.published_at_kst || ""));
+      }
+
+      document.getElementById("videoCountLabel").textContent = `${vids.length}편 표시`;
+
+      if (!vids.length) {
+        listEl.innerHTML = `<div class="empty-msg">해당 조건의 영상이 아직 없습니다.</div>`;
+        return;
+      }
+
+      listEl.innerHTML = vids.map((v) => {
+        const badge = v.mode === "shorts" ? "쇼츠" : "롱폼";
+        const srcText = (v.scripture_sources && v.scripture_sources[0]) ? v.scripture_sources[0] : "";
+        const privTag = v.privacy_status !== "public" ? ` · ${v.privacy_status}` : "";
+        return `
+          <a class="video-card" href="${v.url}" target="_blank" rel="noopener">
+            <div class="thumb-wrap ${v.mode}">
+              ${v.thumbnail ? `<img src="${v.thumbnail}" alt="" loading="lazy" />` : ""}
+              <span class="mode-pill">${badge}</span>
+            </div>
+            <div class="video-meta">
+              <div>
+                <h3 class="video-title">${escapeHtml(v.title)}</h3>
+                ${srcText ? `<div class="video-source">${escapeHtml(srcText)}</div>` : ""}
+              </div>
+              <div class="video-stats">
+                <span class="views-strong">조회 ${fmt(v.views)}</span>
+                <span>좋아요 ${fmt(v.likes)}</span>
+                <span>댓글 ${fmt(v.comments)}</span>
+                <span>${(v.published_at_kst || "").slice(5, 10)}${privTag}</span>
+              </div>
+            </div>
+          </a>
+        `;
+      }).join("");
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function switchChart(metric) {
+      currentMetric = metric;
+      document.querySelectorAll("[data-metric]").forEach((b) => b.classList.toggle("active", b.dataset.metric === metric));
+      renderChart();
+    }
+
+    function setSort(sort) {
+      currentSort = sort;
+      document.querySelectorAll("[data-sort]").forEach((b) => b.classList.toggle("active", b.dataset.sort === sort));
+      renderVideos();
+    }
+
+    function setFilter(filter) {
+      currentFilter = filter;
+      document.querySelectorAll("[data-filter]").forEach((b) => b.classList.toggle("active", b.dataset.filter === filter));
+      renderVideos();
+    }
+
+    async function loadDashboard() {
+      try {
+        const res = await fetch(`./stats.json?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) throw new Error("통계 데이터를 불러오지 못했습니다.");
+        STATE = await res.json();
+
+        const ch = STATE.channel;
+        document.getElementById("channelName").textContent = ch.name;
+        document.getElementById("channelHandle").textContent = ch.handle;
+        document.getElementById("channelLink").href = ch.url;
+        document.getElementById("updatedAt").textContent = STATE.updated_at_kst;
+
+        document.getElementById("kpiSubs").textContent = fmt(ch.subscribers);
+        document.getElementById("kpiViews").textContent = fmt(ch.total_views);
+        formatDeltaPill(document.getElementById("kpiSubsDelta"), ch.today_sub_delta, "명");
+        formatDeltaPill(document.getElementById("kpiViewsDelta"), ch.today_view_delta, "회");
+
+        const shortsCnt = (STATE.videos || []).filter((v) => v.mode === "shorts").length;
+        const longCnt = (STATE.videos || []).filter((v) => v.mode === "longform").length;
+        document.getElementById("kpiVideos").textContent = fmt(ch.video_count);
+        document.getElementById("kpiBreakdown").textContent = `(쇼츠 ${shortsCnt} · 롱폼 ${longCnt})`;
+
+        const used = STATE.automation.used_scriptures || 0;
+        const total = STATE.automation.total_scriptures || 100;
+        const pct = Math.max(2, Math.min(100, Math.round((used / total) * 100)));
+        document.getElementById("scriptureCount").textContent = `${used} / ${total} (${pct}%)`;
+        document.getElementById("scriptureBar").style.width = `${pct}%`;
+        document.getElementById("shortsSched").textContent = `쇼츠: ${STATE.automation.shorts_schedule}`;
+        document.getElementById("longSched").textContent = `롱폼: ${STATE.automation.longform_schedule}`;
+
+        renderChart();
+        renderDailyTable();
+        renderVideos();
+      } catch (err) {
+        document.getElementById("updatedAt").textContent = "연결 대기 중";
+        document.getElementById("videoList").innerHTML = `<div class="empty-msg">${err.message}</div>`;
+      }
+    }
+
+    loadDashboard();
+  </script>
+</body>
+</html>

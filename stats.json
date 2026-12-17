@@ -1,0 +1,48 @@
+{
+  "updated_at_kst": "2026-12-17 13:01 KST",
+  "channel": {
+    "id": "UCI7BTquSg9OAoG6SMdoMA8g",
+    "name": "고요의 한 문장",
+    "handle": "@goyo_oneline",
+    "url": "https://www.youtube.com/channel/UCI7BTquSg9OAoG6SMdoMA8g",
+    "subscribers": 0,
+    "total_views": 0,
+    "video_count": 1,
+    "today_sub_delta": 0,
+    "today_view_delta": 0
+  },
+  "automation": {
+    "used_scriptures": 1,
+    "total_scriptures": 100,
+    "shorts_schedule": "매일 오후 7:00 KST",
+    "longform_schedule": "매주 일요일 오후 8:00 KST"
+  },
+  "daily_snapshots": [
+    {
+      "date": "2026-12-17",
+      "subscribers": 0,
+      "views": 0,
+      "videos": 1,
+      "sub_delta": 0,
+      "view_delta": 0
+    }
+  ],
+  "videos": [
+    {
+      "video_id": "C5HDR0WKzQs",
+      "title": "열심히 살았는데 왜 마음은 공허할까요",
+      "mode": "shorts",
+      "duration_sec": 52,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "privacy_status": "public",
+      "published_at_kst": "2026-12-17 12:57",
+      "thumbnail": "https://i.ytimg.com/vi/C5HDR0WKzQs/hqdefault.jpg",
+      "url": "https://youtube.com/shorts/C5HDR0WKzQs",
+      "scripture_sources": [
+        "숫타니파타(Sn 1.8) 자애경 제144게"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "고요의 한 문장 — 채널 대시보드",
+  "short_name": "고요 대시보드",
+  "description": "고요의 한 문장 유튜브 채널 일별 구독자·조회수 자동화 대시보드",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0D1219",
+  "theme_color": "#0D1219",
+  "icons": [
+    {
+      "src": "./icon.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
