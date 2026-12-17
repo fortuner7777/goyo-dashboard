@@ -1,18 +1,18 @@
 {
-  "updated_at_kst": "2026-12-17 13:23 KST",
+  "updated_at_kst": "2026-12-17 15:09 KST",
   "channel": {
     "id": "UCI7BTquSg9OAoG6SMdoMA8g",
     "name": "고요의 한 문장",
     "handle": "@goyo_oneline",
     "url": "https://www.youtube.com/channel/UCI7BTquSg9OAoG6SMdoMA8g",
-    "subscribers": 2,
-    "total_views": 6,
-    "video_count": 2,
+    "subscribers": 3,
+    "total_views": 79,
+    "video_count": 3,
     "today_sub_delta": 0,
     "today_view_delta": 0
   },
   "automation": {
-    "used_scriptures": 2,
+    "used_scriptures": 3,
     "total_scriptures": 100,
     "shorts_schedule": "매일 오후 7:00 KST",
     "longform_schedule": "매주 일요일 오후 8:00 KST"
@@ -20,22 +20,38 @@
   "daily_snapshots": [
     {
       "date": "2026-12-17",
-      "subscribers": 2,
-      "views": 6,
-      "videos": 2,
+      "subscribers": 3,
+      "views": 79,
+      "videos": 3,
       "sub_delta": 0,
       "view_delta": 0
     }
   ],
   "videos": [
     {
+      "video_id": "nbMSXya0o-g",
+      "title": "아무 일도 없던 것처럼 하루를 마무리하고 싶을 때",
+      "mode": "shorts",
+      "duration_sec": 28,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "privacy_status": "public",
+      "published_at_kst": "2026-12-17 15:08",
+      "thumbnail": "https://i.ytimg.com/vi/nbMSXya0o-g/hqdefault.jpg",
+      "url": "https://youtube.com/shorts/nbMSXya0o-g",
+      "scripture_sources": [
+        "법구경(法句經) 제9장 악품 제121게"
+      ]
+    },
+    {
       "video_id": "aJP-KvqcJNc",
       "title": "서운함에 잠 못 드는 밤, 억울한 마음을 씻어내는 지혜",
       "mode": "shorts",
       "duration_sec": 55,
-      "views": 0,
-      "likes": 0,
-      "comments": 0,
+      "views": 55,
+      "likes": 5,
+      "comments": 1,
       "privacy_status": "public",
       "published_at_kst": "2026-12-17 13:22",
       "thumbnail": "https://i.ytimg.com/vi/aJP-KvqcJNc/hqdefault.jpg",
@@ -49,9 +65,9 @@
       "title": "열심히 살았는데 왜 마음은 공허할까요",
       "mode": "shorts",
       "duration_sec": 52,
-      "views": 6,
-      "likes": 0,
-      "comments": 0,
+      "views": 24,
+      "likes": 2,
+      "comments": 1,
       "privacy_status": "public",
       "published_at_kst": "2026-12-17 12:57",
       "thumbnail": "https://i.ytimg.com/vi/C5HDR0WKzQs/hqdefault.jpg",
