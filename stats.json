@@ -1,18 +1,18 @@
 {
-  "updated_at_kst": "2026-12-17 13:02 KST",
+  "updated_at_kst": "2026-12-17 13:23 KST",
   "channel": {
     "id": "UCI7BTquSg9OAoG6SMdoMA8g",
     "name": "고요의 한 문장",
     "handle": "@goyo_oneline",
     "url": "https://www.youtube.com/channel/UCI7BTquSg9OAoG6SMdoMA8g",
-    "subscribers": 0,
-    "total_views": 0,
-    "video_count": 1,
+    "subscribers": 2,
+    "total_views": 6,
+    "video_count": 2,
     "today_sub_delta": 0,
     "today_view_delta": 0
   },
   "automation": {
-    "used_scriptures": 1,
+    "used_scriptures": 2,
     "total_scriptures": 100,
     "shorts_schedule": "매일 오후 7:00 KST",
     "longform_schedule": "매주 일요일 오후 8:00 KST"
@@ -20,20 +20,36 @@
   "daily_snapshots": [
     {
       "date": "2026-12-17",
-      "subscribers": 0,
-      "views": 0,
-      "videos": 1,
+      "subscribers": 2,
+      "views": 6,
+      "videos": 2,
       "sub_delta": 0,
       "view_delta": 0
     }
   ],
   "videos": [
     {
+      "video_id": "aJP-KvqcJNc",
+      "title": "서운함에 잠 못 드는 밤, 억울한 마음을 씻어내는 지혜",
+      "mode": "shorts",
+      "duration_sec": 55,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "privacy_status": "public",
+      "published_at_kst": "2026-12-17 13:22",
+      "thumbnail": "https://i.ytimg.com/vi/aJP-KvqcJNc/hqdefault.jpg",
+      "url": "https://youtube.com/shorts/aJP-KvqcJNc",
+      "scripture_sources": [
+        "중부(MN 21) 톱의 비유 경"
+      ]
+    },
+    {
       "video_id": "C5HDR0WKzQs",
       "title": "열심히 살았는데 왜 마음은 공허할까요",
       "mode": "shorts",
       "duration_sec": 52,
-      "views": 0,
+      "views": 6,
       "likes": 0,
       "comments": 0,
       "privacy_status": "public",
