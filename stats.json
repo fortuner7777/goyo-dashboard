@@ -1,15 +1,15 @@
 {
-  "updated_at_kst": "2026-12-18 03:54 KST",
+  "updated_at_kst": "2026-12-18 11:57 KST",
   "channel": {
     "id": "UCI7BTquSg9OAoG6SMdoMA8g",
     "name": "고요의 한 문장",
     "handle": "@goyo_oneline",
     "url": "https://www.youtube.com/channel/UCI7BTquSg9OAoG6SMdoMA8g",
     "subscribers": 4,
-    "total_views": 292,
+    "total_views": 299,
     "video_count": 4,
     "today_sub_delta": 1,
-    "today_view_delta": 213
+    "today_view_delta": 220
   },
   "automation": {
     "used_scriptures": 4,
@@ -29,10 +29,10 @@
     {
       "date": "2026-12-18",
       "subscribers": 4,
-      "views": 292,
+      "views": 299,
       "videos": 4,
       "sub_delta": 1,
-      "view_delta": 213
+      "view_delta": 220
     }
   ],
   "videos": [
@@ -46,7 +46,7 @@
       "comments": 0,
       "privacy_status": "private",
       "published_at_kst": "2026-12-18 01:24",
-      "thumbnail": "https://i9.ytimg.com/vi/dK53Iq9tWXk/hqdefault.jpg?sqp=CNjdkNkG&rs=AOn4CLB3WB4KhefpVI396mB-jrAlxIKuXw",
+      "thumbnail": "https://i9.ytimg.com/vi/dK53Iq9tWXk/hqdefault.jpg?sqp=CITBktkG&rs=AOn4CLAKYLq4-p7orBq7iDrMUyZQLvDmog",
       "url": "https://youtube.com/shorts/dK53Iq9tWXk",
       "scripture_sources": [
         "증지부(앙굿따라 니까야) 세상의 여덟 가지 바람"
@@ -57,7 +57,7 @@
       "title": "아무 일도 없던 것처럼 하루를 마무리하고 싶을 때",
       "mode": "shorts",
       "duration_sec": 28,
-      "views": 15,
+      "views": 21,
       "likes": 0,
       "comments": 0,
       "privacy_status": "public",
@@ -73,7 +73,7 @@
       "title": "서운함에 잠 못 드는 밤, 억울한 마음을 씻어내는 지혜",
       "mode": "shorts",
       "duration_sec": 55,
-      "views": 134,
+      "views": 135,
       "likes": 5,
       "comments": 1,
       "privacy_status": "public",
