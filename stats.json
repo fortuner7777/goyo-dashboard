@@ -1,18 +1,18 @@
 {
-  "updated_at_kst": "2026-12-19 11:54 KST",
+  "updated_at_kst": "2026-12-20 01:57 KST",
   "channel": {
     "id": "UCI7BTquSg9OAoG6SMdoMA8g",
     "name": "고요의 한 문장",
     "handle": "@goyo_oneline",
     "url": "https://www.youtube.com/channel/UCI7BTquSg9OAoG6SMdoMA8g",
-    "subscribers": 5,
-    "total_views": 534,
-    "video_count": 5,
-    "today_sub_delta": 1,
-    "today_view_delta": 235
+    "subscribers": 7,
+    "total_views": 1000,
+    "video_count": 6,
+    "today_sub_delta": 2,
+    "today_view_delta": 466
   },
   "automation": {
-    "used_scriptures": 5,
+    "used_scriptures": 6,
     "total_scriptures": 100,
     "shorts_schedule": "매일 오후 7:00 KST",
     "longform_schedule": "매주 일요일 오후 8:00 KST"
@@ -41,15 +41,39 @@
       "videos": 5,
       "sub_delta": 1,
       "view_delta": 235
+    },
+    {
+      "date": "2026-12-20",
+      "subscribers": 7,
+      "views": 1000,
+      "videos": 6,
+      "sub_delta": 2,
+      "view_delta": 466
     }
   ],
   "videos": [
+    {
+      "video_id": "zV1YsOFCurw",
+      "title": "아무 일도 없는데 마음이 무너지는 밤에",
+      "mode": "shorts",
+      "duration_sec": 38,
+      "views": 457,
+      "likes": 2,
+      "comments": 0,
+      "privacy_status": "public",
+      "published_at_kst": "2026-12-19 21:00",
+      "thumbnail": "https://i.ytimg.com/vi/zV1YsOFCurw/hqdefault.jpg",
+      "url": "https://youtube.com/shorts/zV1YsOFCurw",
+      "scripture_sources": [
+        "중아함경(맛지마 니까야) 하룻밤의 현자 경"
+      ]
+    },
     {
       "video_id": "aK-VFk6QcEk",
       "title": "사람에게 데인 마음을 닫아버릴 때 생기는 일",
       "mode": "shorts",
       "duration_sec": 37,
-      "views": 202,
+      "views": 207,
       "likes": 0,
       "comments": 0,
       "privacy_status": "public",
@@ -65,7 +89,7 @@
       "title": "다 쏟아부은 밤, 문득 찾아온 공허함을 건너는 법",
       "mode": "shorts",
       "duration_sec": 32,
-      "views": 13,
+      "views": 16,
       "likes": 0,
       "comments": 0,
       "privacy_status": "public",
@@ -81,7 +105,7 @@
       "title": "아무 일도 없던 것처럼 하루를 마무리하고 싶을 때",
       "mode": "shorts",
       "duration_sec": 28,
-      "views": 34,
+      "views": 35,
       "likes": 2,
       "comments": 0,
       "privacy_status": "public",
