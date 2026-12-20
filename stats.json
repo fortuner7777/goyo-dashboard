@@ -1,18 +1,18 @@
 {
-  "updated_at_kst": "2026-12-20 11:39 KST",
+  "updated_at_kst": "2026-12-21 02:15 KST",
   "channel": {
     "id": "UCI7BTquSg9OAoG6SMdoMA8g",
     "name": "고요의 한 문장",
     "handle": "@goyo_oneline",
     "url": "https://www.youtube.com/channel/UCI7BTquSg9OAoG6SMdoMA8g",
-    "subscribers": 7,
-    "total_views": 1160,
-    "video_count": 6,
-    "today_sub_delta": 2,
-    "today_view_delta": 626
+    "subscribers": 10,
+    "total_views": 1560,
+    "video_count": 7,
+    "today_sub_delta": 3,
+    "today_view_delta": 400
   },
   "automation": {
-    "used_scriptures": 6,
+    "used_scriptures": 7,
     "total_scriptures": 100,
     "shorts_schedule": "매일 오후 7:00 KST",
     "longform_schedule": "매주 일요일 오후 8:00 KST"
@@ -49,15 +49,39 @@
       "videos": 6,
       "sub_delta": 2,
       "view_delta": 626
+    },
+    {
+      "date": "2026-12-21",
+      "subscribers": 10,
+      "views": 1560,
+      "videos": 7,
+      "sub_delta": 3,
+      "view_delta": 400
     }
   ],
   "videos": [
+    {
+      "video_id": "JQqMzfgjcFY",
+      "title": "새벽 두 시, 멈추지 않는 생각에 지칠 때",
+      "mode": "shorts",
+      "duration_sec": 39,
+      "views": 387,
+      "likes": 6,
+      "comments": 0,
+      "privacy_status": "public",
+      "published_at_kst": "2026-12-20 23:20",
+      "thumbnail": "https://i.ytimg.com/vi/JQqMzfgjcFY/hqdefault.jpg",
+      "url": "https://youtube.com/shorts/JQqMzfgjcFY",
+      "scripture_sources": [
+        "법구경(法句經) 제1장 쌍요품 제1게"
+      ]
+    },
     {
       "video_id": "zV1YsOFCurw",
       "title": "아무 일도 없는데 마음이 무너지는 밤에",
       "mode": "shorts",
       "duration_sec": 38,
-      "views": 608,
+      "views": 610,
       "likes": 2,
       "comments": 0,
       "privacy_status": "public",
@@ -73,7 +97,7 @@
       "title": "사람에게 데인 마음을 닫아버릴 때 생기는 일",
       "mode": "shorts",
       "duration_sec": 37,
-      "views": 209,
+      "views": 217,
       "likes": 0,
       "comments": 0,
       "privacy_status": "public",
@@ -89,7 +113,7 @@
       "title": "다 쏟아부은 밤, 문득 찾아온 공허함을 건너는 법",
       "mode": "shorts",
       "duration_sec": 32,
-      "views": 23,
+      "views": 26,
       "likes": 0,
       "comments": 0,
       "privacy_status": "public",
