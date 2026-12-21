@@ -1,18 +1,18 @@
 {
-  "updated_at_kst": "2026-12-21 11:55 KST",
+  "updated_at_kst": "2026-12-22 06:01 KST",
   "channel": {
     "id": "UCI7BTquSg9OAoG6SMdoMA8g",
     "name": "고요의 한 문장",
     "handle": "@goyo_oneline",
     "url": "https://www.youtube.com/channel/UCI7BTquSg9OAoG6SMdoMA8g",
-    "subscribers": 12,
-    "total_views": 2291,
-    "video_count": 7,
-    "today_sub_delta": 5,
-    "today_view_delta": 1131
+    "subscribers": 13,
+    "total_views": 2350,
+    "video_count": 8,
+    "today_sub_delta": 1,
+    "today_view_delta": 59
   },
   "automation": {
-    "used_scriptures": 7,
+    "used_scriptures": 8,
     "total_scriptures": 100,
     "shorts_schedule": "매일 오후 7:00 KST",
     "longform_schedule": "매주 일요일 오후 8:00 KST"
@@ -57,15 +57,39 @@
       "videos": 7,
       "sub_delta": 5,
       "view_delta": 1131
+    },
+    {
+      "date": "2026-12-22",
+      "subscribers": 13,
+      "views": 2350,
+      "videos": 8,
+      "sub_delta": 1,
+      "view_delta": 59
     }
   ],
   "videos": [
+    {
+      "video_id": "-ofmUqvqpg8",
+      "title": "나이 들수록 혼자가 편해진다면",
+      "mode": "shorts",
+      "duration_sec": 48,
+      "views": 48,
+      "likes": 2,
+      "comments": 1,
+      "privacy_status": "public",
+      "published_at_kst": "2026-12-21 19:42",
+      "thumbnail": "https://i.ytimg.com/vi/-ofmUqvqpg8/hqdefault.jpg",
+      "url": "https://youtube.com/shorts/-ofmUqvqpg8",
+      "scripture_sources": [
+        "숫타니파타(Sutta Nipata) 무소의 뿔 경"
+      ]
+    },
     {
       "video_id": "JQqMzfgjcFY",
       "title": "새벽 두 시, 멈추지 않는 생각에 지칠 때",
       "mode": "shorts",
       "duration_sec": 39,
-      "views": 1109,
+      "views": 1119,
       "likes": 17,
       "comments": 0,
       "privacy_status": "public",
@@ -81,7 +105,7 @@
       "title": "아무 일도 없는데 마음이 무너지는 밤에",
       "mode": "shorts",
       "duration_sec": 38,
-      "views": 619,
+      "views": 620,
       "likes": 2,
       "comments": 0,
       "privacy_status": "public",
