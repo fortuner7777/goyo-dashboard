@@ -1,18 +1,18 @@
 {
-  "updated_at_kst": "2026-12-22 13:39 KST",
+  "updated_at_kst": "2026-12-23 04:14 KST",
   "channel": {
     "id": "UCI7BTquSg9OAoG6SMdoMA8g",
     "name": "고요의 한 문장",
     "handle": "@goyo_oneline",
     "url": "https://www.youtube.com/channel/UCI7BTquSg9OAoG6SMdoMA8g",
     "subscribers": 13,
-    "total_views": 2352,
-    "video_count": 9,
-    "today_sub_delta": 1,
-    "today_view_delta": 61
+    "total_views": 2361,
+    "video_count": 10,
+    "today_sub_delta": 0,
+    "today_view_delta": 9
   },
   "automation": {
-    "used_scriptures": 8,
+    "used_scriptures": 9,
     "total_scriptures": 100,
     "shorts_schedule": "매일 오후 7:00 KST",
     "longform_schedule": "매주 일요일 오후 8:00 KST"
@@ -65,16 +65,40 @@
       "videos": 9,
       "sub_delta": 1,
       "view_delta": 61
+    },
+    {
+      "date": "2026-12-23",
+      "subscribers": 13,
+      "views": 2361,
+      "videos": 10,
+      "sub_delta": 0,
+      "view_delta": 9
     }
   ],
   "videos": [
+    {
+      "video_id": "r0Sw2n-Zi7U",
+      "title": "아무것도 하기 싫고 무기력한 날, 억지로 일어나지 마세요",
+      "mode": "shorts",
+      "duration_sec": 39,
+      "views": 3,
+      "likes": 1,
+      "comments": 0,
+      "privacy_status": "public",
+      "published_at_kst": "2026-12-22 21:00",
+      "thumbnail": "https://i.ytimg.com/vi/r0Sw2n-Zi7U/hqdefault.jpg",
+      "url": "https://youtube.com/shorts/r0Sw2n-Zi7U",
+      "scripture_sources": [
+        "상응부(상윳따 니까야) 불의 비유 경 · SN 46.53"
+      ]
+    },
     {
       "video_id": "Gm0cURM9thY",
       "title": "내 성의를 다했음에도 돌아온 상처와 배신감으로 마음의 문을 닫고 싶은 밤, 고요한 수면 낭독",
       "mode": "longform",
       "duration_sec": 273,
-      "views": 1,
-      "likes": 1,
+      "views": 5,
+      "likes": 2,
       "comments": 0,
       "privacy_status": "public",
       "published_at_kst": "2026-12-22 12:28",
@@ -93,7 +117,7 @@
       "title": "나이 들수록 혼자가 편해진다면",
       "mode": "shorts",
       "duration_sec": 48,
-      "views": 49,
+      "views": 50,
       "likes": 2,
       "comments": 1,
       "privacy_status": "public",
@@ -205,7 +229,7 @@
       "title": "열심히 살았는데 왜 마음은 공허할까요",
       "mode": "shorts",
       "duration_sec": 52,
-      "views": 146,
+      "views": 147,
       "likes": 7,
       "comments": 2,
       "privacy_status": "public",
