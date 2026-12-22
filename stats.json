@@ -1,15 +1,15 @@
 {
-  "updated_at_kst": "2026-12-22 06:59 KST",
+  "updated_at_kst": "2026-12-22 13:39 KST",
   "channel": {
     "id": "UCI7BTquSg9OAoG6SMdoMA8g",
     "name": "고요의 한 문장",
     "handle": "@goyo_oneline",
     "url": "https://www.youtube.com/channel/UCI7BTquSg9OAoG6SMdoMA8g",
     "subscribers": 13,
-    "total_views": 2350,
-    "video_count": 8,
+    "total_views": 2352,
+    "video_count": 9,
     "today_sub_delta": 1,
-    "today_view_delta": 59
+    "today_view_delta": 61
   },
   "automation": {
     "used_scriptures": 8,
@@ -61,19 +61,39 @@
     {
       "date": "2026-12-22",
       "subscribers": 13,
-      "views": 2350,
-      "videos": 8,
+      "views": 2352,
+      "videos": 9,
       "sub_delta": 1,
-      "view_delta": 59
+      "view_delta": 61
     }
   ],
   "videos": [
+    {
+      "video_id": "Gm0cURM9thY",
+      "title": "내 성의를 다했음에도 돌아온 상처와 배신감으로 마음의 문을 닫고 싶은 밤, 고요한 수면 낭독",
+      "mode": "longform",
+      "duration_sec": 273,
+      "views": 1,
+      "likes": 1,
+      "comments": 0,
+      "privacy_status": "public",
+      "published_at_kst": "2026-12-22 12:28",
+      "thumbnail": "https://i.ytimg.com/vi/Gm0cURM9thY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Gm0cURM9thY",
+      "scripture_sources": [
+        "증지부(앙굿따라 니까야) 세상의 여덟 가지 바람",
+        "법구경(法句經) 제12장 자기품 제160게",
+        "중아함경(맛지마 니까야) 하룻밤의 현자 경",
+        "법구경(法句經) 제1장 쌍요품 제1게",
+        "숫타니파타(Sutta Nipata) 무소의 뿔 경"
+      ]
+    },
     {
       "video_id": "-ofmUqvqpg8",
       "title": "나이 들수록 혼자가 편해진다면",
       "mode": "shorts",
       "duration_sec": 48,
-      "views": 48,
+      "views": 49,
       "likes": 2,
       "comments": 1,
       "privacy_status": "public",
