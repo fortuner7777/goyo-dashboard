@@ -1,18 +1,18 @@
 {
-  "updated_at_kst": "2026-12-23 13:31 KST",
+  "updated_at_kst": "2026-12-23 19:27 KST",
   "channel": {
     "id": "UCI7BTquSg9OAoG6SMdoMA8g",
     "name": "고요의 한 문장",
     "handle": "@goyo_oneline",
     "url": "https://www.youtube.com/channel/UCI7BTquSg9OAoG6SMdoMA8g",
     "subscribers": 13,
-    "total_views": 2360,
-    "video_count": 10,
+    "total_views": 2362,
+    "video_count": 11,
     "today_sub_delta": 0,
-    "today_view_delta": 8
+    "today_view_delta": 10
   },
   "automation": {
-    "used_scriptures": 9,
+    "used_scriptures": 10,
     "total_scriptures": 100,
     "shorts_schedule": "매일 오후 7:00 KST",
     "longform_schedule": "매주 일요일 오후 8:00 KST"
@@ -69,19 +69,35 @@
     {
       "date": "2026-12-23",
       "subscribers": 13,
-      "views": 2360,
-      "videos": 10,
+      "views": 2362,
+      "videos": 11,
       "sub_delta": 0,
-      "view_delta": 8
+      "view_delta": 10
     }
   ],
   "videos": [
+    {
+      "video_id": "uAa7cfM3j2Y",
+      "title": "애써 마음을 다잡으려 할수록 조급해지는 밤",
+      "mode": "shorts",
+      "duration_sec": 43,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "privacy_status": "private",
+      "published_at_kst": "2026-12-23 17:53",
+      "thumbnail": "https://i9.ytimg.com/vi/uAa7cfM3j2Y/hqdefault.jpg?sqp=CPzCrtkG&rs=AOn4CLAOEH0q8zrUEKidWfRiBirWXpULJg",
+      "url": "https://youtube.com/shorts/uAa7cfM3j2Y",
+      "scripture_sources": [
+        "법구경(法句經) 제8장 천품 제103게"
+      ]
+    },
     {
       "video_id": "r0Sw2n-Zi7U",
       "title": "아무것도 하기 싫고 무기력한 날, 억지로 일어나지 마세요",
       "mode": "shorts",
       "duration_sec": 39,
-      "views": 3,
+      "views": 4,
       "likes": 1,
       "comments": 0,
       "privacy_status": "public",
@@ -133,7 +149,7 @@
       "title": "새벽 두 시, 멈추지 않는 생각에 지칠 때",
       "mode": "shorts",
       "duration_sec": 39,
-      "views": 1119,
+      "views": 1120,
       "likes": 17,
       "comments": 0,
       "privacy_status": "public",

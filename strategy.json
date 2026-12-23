@@ -1,26 +1,26 @@
 {
-  "updated_at_kst": "2026-12-23T12:12:35+09:00",
-  "analyzed_video_count": 10,
-  "headline": "고양이 캐릭터와 38초 안팎의 밤 감성 법구경이 승기를 잡았다",
-  "diagnosis": "TOP 3 영상은 평균 조회수 651회를 기록하며 고양이 캐릭터(cat_avg 343.5회)와 '법구경' 조합이 강력하게 작동했으나, BOTTOM 3 영상은 극단적인 노출 저하로 평균 21회에 그쳤습니다. 특히 38초대 길이는 시청 유지에 유리한 반면, 30초 미만의 짧은 영상(nbMSXya0o-g)은 알고리즘 선택을 받지 못했습니다.",
+  "updated_at_kst": "2026-12-23T19:27:58+09:00",
+  "analyzed_video_count": 11,
+  "headline": "고양이 캐릭터와 37~38초 길이의 밤 감성 제목이 성패를 가름",
+  "diagnosis": "고양이(cat) 캐릭터가 등장한 TOP 1 영상은 1,120회를 기록한 반면, 사람(person) 캐릭터 위주의 하위 영상은 최저 0~26회에 그쳤습니다. 심야의 감성을 자극하는 직관적인 37~38초 대의 길이와 법구경 같은 보편적 경전 조합이 압도적인 조회수를 견인했습니다.",
   "winning_patterns": [
-    "고양이 캐릭터(cat)와 새벽/밤 감성 키워드의 결합",
-    "법구경 등 직관적이고 보편적인 경전 인용",
-    "36~39초 사이의 호흡이 여유로운 영상 길이"
+    "고양이(cat) 캐릭터와 한옥/달밤 무드 조합 (평균 조회수 견인)",
+    "37초~38초대의 호흡이 빠른 숏폼 전용 템포",
+    "새벽, 밤, 무너짐 등 직관적이고 공감 가는 심야 감성 제목"
   ],
   "avoid_patterns": [
-    "30초 미만의 지나치게 짧은 러닝타임",
-    "대중성이 낮은 복잡한 니까야 경전 원제목 노출"
+    "사람(person) 캐릭터 중심의 단조로운 연출",
+    "42초 이상의 늘어지는 호흡과 난해한 경전명 노출"
   ],
-  "next_video_directive": "Agent 1은 '새벽 2시'나 '무너지는 밤'처럼 불면과 위로를 찾는 타겟층의 고민을 저격하는 제목을 발굴하고, Agent 2는 법구경 구절을 활용해 고양이 캐릭터 중심의 38~39초 분량 쇼츠 대본을 작성해주세요.",
-  "recommended_duration_sec": "38~39초",
+  "next_video_directive": "Agent 1은 '새벽, 불안, 인간관계'를 키워드로 한 심야 공감형 주제를 발굴하고, Agent 2는 법구경 등 친숙한 경전을 바탕으로 고양이 캐릭터를 활용한 38초 내외의 대본을 작성하라.",
+  "recommended_duration_sec": "38~50초",
   "recommended_character_focus": "cat",
   "metrics": {
-    "total_shorts": 9,
-    "avg_shorts_views": 261.7,
-    "cat_avg_views": 343.5,
-    "person_avg_views": 231.7,
+    "total_shorts": 10,
+    "avg_shorts_views": 235.7,
+    "cat_avg_views": 344.0,
+    "person_avg_views": 173.8,
     "top_video_title": "새벽 두 시, 멈추지 않는 생각에 지칠 때",
-    "top_video_views": 1119
+    "top_video_views": 1120
   }
 }
