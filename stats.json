@@ -1,15 +1,15 @@
 {
-  "updated_at_kst": "2026-12-23 19:27 KST",
+  "updated_at_kst": "2026-12-24 02:55 KST",
   "channel": {
     "id": "UCI7BTquSg9OAoG6SMdoMA8g",
     "name": "고요의 한 문장",
     "handle": "@goyo_oneline",
     "url": "https://www.youtube.com/channel/UCI7BTquSg9OAoG6SMdoMA8g",
     "subscribers": 13,
-    "total_views": 2362,
+    "total_views": 2366,
     "video_count": 11,
     "today_sub_delta": 0,
-    "today_view_delta": 10
+    "today_view_delta": 4
   },
   "automation": {
     "used_scriptures": 10,
@@ -73,6 +73,14 @@
       "videos": 11,
       "sub_delta": 0,
       "view_delta": 10
+    },
+    {
+      "date": "2026-12-24",
+      "subscribers": 13,
+      "views": 2366,
+      "videos": 11,
+      "sub_delta": 0,
+      "view_delta": 4
     }
   ],
   "videos": [
@@ -81,12 +89,12 @@
       "title": "애써 마음을 다잡으려 할수록 조급해지는 밤",
       "mode": "shorts",
       "duration_sec": 43,
-      "views": 0,
+      "views": 4,
       "likes": 0,
       "comments": 0,
-      "privacy_status": "private",
-      "published_at_kst": "2026-12-23 17:53",
-      "thumbnail": "https://i9.ytimg.com/vi/uAa7cfM3j2Y/hqdefault.jpg?sqp=CPzCrtkG&rs=AOn4CLAOEH0q8zrUEKidWfRiBirWXpULJg",
+      "privacy_status": "public",
+      "published_at_kst": "2026-12-23 21:00",
+      "thumbnail": "https://i.ytimg.com/vi/uAa7cfM3j2Y/hqdefault.jpg",
       "url": "https://youtube.com/shorts/uAa7cfM3j2Y",
       "scripture_sources": [
         "법구경(法句經) 제8장 천품 제103게"
