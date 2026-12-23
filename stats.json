@@ -1,15 +1,15 @@
 {
-  "updated_at_kst": "2026-12-23 13:30 KST",
+  "updated_at_kst": "2026-12-23 13:31 KST",
   "channel": {
     "id": "UCI7BTquSg9OAoG6SMdoMA8g",
     "name": "고요의 한 문장",
     "handle": "@goyo_oneline",
     "url": "https://www.youtube.com/channel/UCI7BTquSg9OAoG6SMdoMA8g",
     "subscribers": 13,
-    "total_views": 2361,
+    "total_views": 2360,
     "video_count": 10,
     "today_sub_delta": 0,
-    "today_view_delta": 9
+    "today_view_delta": 8
   },
   "automation": {
     "used_scriptures": 9,
@@ -69,10 +69,10 @@
     {
       "date": "2026-12-23",
       "subscribers": 13,
-      "views": 2361,
+      "views": 2360,
       "videos": 10,
       "sub_delta": 0,
-      "view_delta": 9
+      "view_delta": 8
     }
   ],
   "videos": [
@@ -81,7 +81,7 @@
       "title": "아무것도 하기 싫고 무기력한 날, 억지로 일어나지 마세요",
       "mode": "shorts",
       "duration_sec": 39,
-      "views": 4,
+      "views": 3,
       "likes": 1,
       "comments": 0,
       "privacy_status": "public",
