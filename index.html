@@ -467,6 +467,17 @@
       <span><strong id="kpiVideos">0</strong>편 <span style="color:var(--muted);font-size:0.76rem;" id="kpiBreakdown"></span></span>
     </div>
 
+    <section class="section" id="strategySection" style="display:none;border-color:rgba(229,198,135,0.28);">
+      <div class="section-head" style="margin-bottom:10px;">
+        <h2 class="section-title" style="color:var(--gold);">Agent 6 · 오늘의 채널 전략</h2>
+        <span id="strategyUpdated" style="font-size:0.72rem;color:var(--muted);"></span>
+      </div>
+      <div id="strategyHeadline" style="font-size:0.92rem;font-weight:600;margin-bottom:8px;color:var(--text);"></div>
+      <p id="strategyDiagnosis" style="font-size:0.8rem;line-height:1.55;color:var(--muted);margin:0 0 10px;"></p>
+      <div id="strategyDirective" style="font-size:0.8rem;line-height:1.55;padding:10px 12px;border-radius:11px;background:rgba(229,198,135,0.08);border:1px solid rgba(229,198,135,0.2);color:var(--text);"></div>
+      <div id="strategyTags" style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;"></div>
+    </section>
+
     <section class="section">
       <div class="section-head">
         <h2 class="section-title">일별 증감 추이</h2>
@@ -746,10 +757,29 @@
         renderChart();
         renderDailyTable();
         renderVideos();
+        loadStrategy();
       } catch (err) {
         document.getElementById("updatedAt").textContent = "연결 대기 중";
         document.getElementById("videoList").innerHTML = `<div class="empty-msg">${err.message}</div>`;
       }
+    }
+
+    async function loadStrategy() {
+      try {
+        const res = await fetch(`./strategy.json?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) return;
+        const st = await res.json();
+        if (!st.headline) return;
+        document.getElementById("strategySection").style.display = "block";
+        document.getElementById("strategyHeadline").textContent = st.headline;
+        document.getElementById("strategyDiagnosis").textContent = st.diagnosis || "";
+        document.getElementById("strategyDirective").textContent = `다음 편 지침: ${st.next_video_directive || ""}`;
+        document.getElementById("strategyUpdated").textContent = (st.updated_at_kst || "").slice(5, 16).replace("T", " ");
+        const tagsEl = document.getElementById("strategyTags");
+        const wins = (st.winning_patterns || []).map((t) => `<span style="font-size:0.72rem;padding:3px 8px;border-radius:999px;background:rgba(126,209,166,0.12);color:var(--jade);">+ ${t}</span>`);
+        const avoids = (st.avoid_patterns || []).map((t) => `<span style="font-size:0.72rem;padding:3px 8px;border-radius:999px;background:rgba(232,143,143,0.12);color:var(--rose);">- ${t}</span>`);
+        tagsEl.innerHTML = [...wins, ...avoids].join("");
+      } catch (_) {}
     }
 
     loadDashboard();
