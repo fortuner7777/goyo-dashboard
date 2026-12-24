@@ -1,18 +1,18 @@
 {
-  "updated_at_kst": "2026-12-24 12:21 KST",
+  "updated_at_kst": "2026-12-24 20:36 KST",
   "channel": {
     "id": "UCI7BTquSg9OAoG6SMdoMA8g",
     "name": "고요의 한 문장",
     "handle": "@goyo_oneline",
     "url": "https://www.youtube.com/channel/UCI7BTquSg9OAoG6SMdoMA8g",
     "subscribers": 13,
-    "total_views": 2374,
-    "video_count": 11,
+    "total_views": 2382,
+    "video_count": 12,
     "today_sub_delta": 0,
-    "today_view_delta": 12
+    "today_view_delta": 20
   },
   "automation": {
-    "used_scriptures": 10,
+    "used_scriptures": 11,
     "total_scriptures": 100,
     "shorts_schedule": "매일 오후 7:00 KST",
     "longform_schedule": "매주 일요일 오후 8:00 KST"
@@ -77,19 +77,35 @@
     {
       "date": "2026-12-24",
       "subscribers": 13,
-      "views": 2374,
-      "videos": 11,
+      "views": 2382,
+      "videos": 12,
       "sub_delta": 0,
-      "view_delta": 12
+      "view_delta": 20
     }
   ],
   "videos": [
+    {
+      "video_id": "N3Rej7FIQeM",
+      "title": "관계에 지쳐 홀로 마음의 문을 닫아버리는 밤",
+      "mode": "shorts",
+      "duration_sec": 38,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "privacy_status": "private",
+      "published_at_kst": "2026-12-24 17:57",
+      "thumbnail": "https://i9.ytimg.com/vi/N3Rej7FIQeM/hqdefault.jpg?sqp=COSGtNkG&rs=AOn4CLCEu1maoR6QOlvekN-vNUk7C9ljZw",
+      "url": "https://youtube.com/shorts/N3Rej7FIQeM",
+      "scripture_sources": [
+        "법구경(法句經) 제12장 자기품 제165게"
+      ]
+    },
     {
       "video_id": "uAa7cfM3j2Y",
       "title": "애써 마음을 다잡으려 할수록 조급해지는 밤",
       "mode": "shorts",
       "duration_sec": 43,
-      "views": 4,
+      "views": 8,
       "likes": 1,
       "comments": 0,
       "privacy_status": "public",
@@ -105,7 +121,7 @@
       "title": "아무것도 하기 싫고 무기력한 날, 억지로 일어나지 마세요",
       "mode": "shorts",
       "duration_sec": 39,
-      "views": 4,
+      "views": 5,
       "likes": 2,
       "comments": 0,
       "privacy_status": "public",
@@ -121,7 +137,7 @@
       "title": "내 성의를 다했음에도 돌아온 상처와 배신감으로 마음의 문을 닫고 싶은 밤, 고요한 수면 낭독",
       "mode": "longform",
       "duration_sec": 273,
-      "views": 6,
+      "views": 9,
       "likes": 2,
       "comments": 0,
       "privacy_status": "public",

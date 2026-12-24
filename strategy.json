@@ -1,25 +1,25 @@
 {
-  "updated_at_kst": "2026-12-24T12:21:52+09:00",
-  "analyzed_video_count": 11,
-  "headline": "고양이 캐릭터와 대중적 경전 조합이 조회수를 견인한다",
-  "diagnosis": "TOP 3 평균 조회수는 고양이 캐릭터(cat_avg 344.8)와 법구경 같은 대중적 경전의 결합으로 1,121회를 기록한 반면, BOTTOM 3은 인물 캐릭터(person_avg 175.5) 중심이며 복잡한 니까야 경전과 4회 미만의 저조한 노출을 기록했습니다. 즉, 시각적 몰입도가 높은 고양이 요소와 직관적인 문장이 승패를 결정지었습니다.",
+  "updated_at_kst": "2026-12-24T20:36:07+09:00",
+  "analyzed_video_count": 12,
+  "headline": "고양이 캐릭터와 법구경 조합만이 생존 루트다",
+  "diagnosis": "TOP 3 평균 조회수(653회)가 압도적인 반면 BOTTOM 3는 노출 부진으로 전멸 수준입니다. 고양이 캐릭터 영상(cat_avg_views 276.0)이 사람 캐릭터(person_avg_views 176.5)보다 월등히 높은 성과를 보였으며, 특히 '법구경' 기반의 직관적인 제목이 시청자의 선택을 받았습니다.",
   "winning_patterns": [
-    "고양이(cat) 캐릭터와 감성 무드 키트(달빛 처마, 찻잔) 조합",
-    "법구경 등 직관적이고 대중적인 경전 인용",
-    "37~39초 내외의 완결된 호흡과 위로형 제목"
+    "고양이 캐릭터(cat) 중심의 시각적 몰입감",
+    "법구경 등 직관적이고 보편적인 경전 출처 활용",
+    "새벽, 밤, 무너지는 마음 등 타겟 감정을 저격하는 제목"
   ],
   "avoid_patterns": [
-    "복잡한 니까야 및 장황한 경전 명칭 사용",
-    "지나치게 무겁거나 추상적인 인물(person) 중심 연출"
+    "사람 캐릭터(person) 중심의 영상 구성",
+    "복잡하거나 생소한 니까야 중심의 경전 선택"
   ],
-  "next_video_directive": "Agent 1은 '법구경'을 기반으로 한 대중적이고 직관적인 위로의 문장을 발굴하고, Agent 2는 고양이 캐릭터와 달빛·찻잔 무드 키트를 활용해 38~40초 분량의 쇼츠 대본을 즉시 작성하세요.",
+  "next_video_directive": "Agent 1은 '새벽'이나 '불안'을 키워드로 한 법구경 기반의 제목을 발굴하고, Agent 2는 고양이(cat) 캐릭터를 활용한 38~40초 분량의 숏폼 대본을 즉시 작성하라.",
   "recommended_duration_sec": "38~40초",
   "recommended_character_focus": "cat",
   "metrics": {
-    "total_shorts": 10,
-    "avg_shorts_views": 236.8,
-    "cat_avg_views": 344.8,
-    "person_avg_views": 175.5,
+    "total_shorts": 11,
+    "avg_shorts_views": 215.7,
+    "cat_avg_views": 276.0,
+    "person_avg_views": 176.5,
     "top_video_title": "새벽 두 시, 멈추지 않는 생각에 지칠 때",
     "top_video_views": 1121
   }
