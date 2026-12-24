@@ -1,25 +1,25 @@
 {
-  "updated_at_kst": "2026-12-24T20:36:07+09:00",
+  "updated_at_kst": "2026-12-25T03:50:25+09:00",
   "analyzed_video_count": 12,
-  "headline": "고양이 캐릭터와 법구경 조합만이 생존 루트다",
-  "diagnosis": "TOP 3 평균 조회수(653회)가 압도적인 반면 BOTTOM 3는 노출 부진으로 전멸 수준입니다. 고양이 캐릭터 영상(cat_avg_views 276.0)이 사람 캐릭터(person_avg_views 176.5)보다 월등히 높은 성과를 보였으며, 특히 '법구경' 기반의 직관적인 제목이 시청자의 선택을 받았습니다.",
+  "headline": "고양이 캐릭터와 38초 내외의 밤 위로 서사가 조회수를 견인합니다",
+  "diagnosis": "TOP 3 영상은 평균 653뷰를 기록한 반면 BOTTOM 3은 평균 14뷰에 그쳤습니다. 고양이 캐릭터(cat_avg_views 287)가 사람 캐릭터(person_avg_views 177)보다 월등히 높은 조회수를 기록했으며, 새벽/밤 감성을 자극하는 제목과 37~38초의 길이를 유지한 콘텐츠가 핵심 유입을 만들었습니다.",
   "winning_patterns": [
-    "고양이 캐릭터(cat) 중심의 시각적 몰입감",
-    "법구경 등 직관적이고 보편적인 경전 출처 활용",
-    "새벽, 밤, 무너지는 마음 등 타겟 감정을 저격하는 제목"
+    "고양이(cat) 캐릭터와 감성적인 무드 키트 조합",
+    "새벽, 밤, 인간관계 등 직관적인 결핍을 건드리는 제목",
+    "36초~39초 사이의 호흡이 빠른 숏폼 길이 유지"
   ],
   "avoid_patterns": [
-    "사람 캐릭터(person) 중심의 영상 구성",
-    "복잡하거나 생소한 니까야 중심의 경전 선택"
+    "사람(person) 캐릭터 중심의 단조로운 시각 연출",
+    "너무 길어지거나 추상적인 메시지로 이탈을 유발하는 구성"
   ],
-  "next_video_directive": "Agent 1은 '새벽'이나 '불안'을 키워드로 한 법구경 기반의 제목을 발굴하고, Agent 2는 고양이(cat) 캐릭터를 활용한 38~40초 분량의 숏폼 대본을 즉시 작성하라.",
-  "recommended_duration_sec": "38~40초",
+  "next_video_directive": "Agent 1은 '새벽 두 시'나 '아무 일도 없는 밤'처럼 깊은 밤의 감정을 자극하는 키워드를 발굴하고, Agent 2는 법구경 등 대중적인 경전을 고양이(cat) 캐릭터와 결합한 38초 내외의 서사로 즉시 구성하세요.",
+  "recommended_duration_sec": "38~50초",
   "recommended_character_focus": "cat",
   "metrics": {
     "total_shorts": 11,
-    "avg_shorts_views": 215.7,
-    "cat_avg_views": 276.0,
-    "person_avg_views": 176.5,
+    "avg_shorts_views": 220.9,
+    "cat_avg_views": 287.0,
+    "person_avg_views": 177.0,
     "top_video_title": "새벽 두 시, 멈추지 않는 생각에 지칠 때",
     "top_video_views": 1121
   }

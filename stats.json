@@ -1,15 +1,15 @@
 {
-  "updated_at_kst": "2026-12-24 20:36 KST",
+  "updated_at_kst": "2026-12-25 03:50 KST",
   "channel": {
     "id": "UCI7BTquSg9OAoG6SMdoMA8g",
     "name": "고요의 한 문장",
     "handle": "@goyo_oneline",
     "url": "https://www.youtube.com/channel/UCI7BTquSg9OAoG6SMdoMA8g",
     "subscribers": 13,
-    "total_views": 2382,
+    "total_views": 2439,
     "video_count": 12,
     "today_sub_delta": 0,
-    "today_view_delta": 20
+    "today_view_delta": 57
   },
   "automation": {
     "used_scriptures": 11,
@@ -81,6 +81,14 @@
       "videos": 12,
       "sub_delta": 0,
       "view_delta": 20
+    },
+    {
+      "date": "2026-12-25",
+      "subscribers": 13,
+      "views": 2439,
+      "videos": 12,
+      "sub_delta": 0,
+      "view_delta": 57
     }
   ],
   "videos": [
@@ -89,12 +97,12 @@
       "title": "관계에 지쳐 홀로 마음의 문을 닫아버리는 밤",
       "mode": "shorts",
       "duration_sec": 38,
-      "views": 0,
-      "likes": 0,
+      "views": 55,
+      "likes": 2,
       "comments": 0,
-      "privacy_status": "private",
-      "published_at_kst": "2026-12-24 17:57",
-      "thumbnail": "https://i9.ytimg.com/vi/N3Rej7FIQeM/hqdefault.jpg?sqp=COSGtNkG&rs=AOn4CLCEu1maoR6QOlvekN-vNUk7C9ljZw",
+      "privacy_status": "public",
+      "published_at_kst": "2026-12-24 21:00",
+      "thumbnail": "https://i.ytimg.com/vi/N3Rej7FIQeM/hqdefault.jpg",
       "url": "https://youtube.com/shorts/N3Rej7FIQeM",
       "scripture_sources": [
         "법구경(法句經) 제12장 자기품 제165게"
@@ -105,7 +113,7 @@
       "title": "애써 마음을 다잡으려 할수록 조급해지는 밤",
       "mode": "shorts",
       "duration_sec": 43,
-      "views": 8,
+      "views": 10,
       "likes": 1,
       "comments": 0,
       "privacy_status": "public",
