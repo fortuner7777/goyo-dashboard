@@ -1,15 +1,15 @@
 {
-  "updated_at_kst": "2026-12-25 23:02 KST",
+  "updated_at_kst": "2026-12-26 04:54 KST",
   "channel": {
     "id": "UCI7BTquSg9OAoG6SMdoMA8g",
     "name": "고요의 한 문장",
     "handle": "@goyo_oneline",
     "url": "https://www.youtube.com/channel/UCI7BTquSg9OAoG6SMdoMA8g",
     "subscribers": 13,
-    "total_views": 2513,
+    "total_views": 2769,
     "video_count": 13,
     "today_sub_delta": 0,
-    "today_view_delta": 131
+    "today_view_delta": 256
   },
   "automation": {
     "used_scriptures": 12,
@@ -91,6 +91,14 @@
       "videos": 13,
       "sub_delta": 0,
       "view_delta": 131
+    },
+    {
+      "date": "2026-12-26",
+      "subscribers": 13,
+      "views": 2769,
+      "videos": 13,
+      "sub_delta": 0,
+      "view_delta": 256
     }
   ],
   "videos": [
@@ -99,8 +107,8 @@
       "title": "여럿이어도 문득 밀려오는 쓸쓸함, 그 마음의 결을 만지는 법 #불교명언",
       "mode": "shorts",
       "duration_sec": 40,
-      "views": 60,
-      "likes": 3,
+      "views": 312,
+      "likes": 5,
       "comments": 0,
       "privacy_status": "public",
       "publish_at_iso": "2026-12-25T12:00:00Z",
@@ -117,8 +125,8 @@
       "title": "관계에 지쳐 홀로 마음의 문을 닫아버리는 밤",
       "mode": "shorts",
       "duration_sec": 38,
-      "views": 64,
-      "likes": 2,
+      "views": 67,
+      "likes": 3,
       "comments": 0,
       "privacy_status": "public",
       "publish_at_iso": "2026-12-24T12:00:00Z",
@@ -229,7 +237,7 @@
       "title": "아무 일도 없는데 마음이 무너지는 밤에",
       "mode": "shorts",
       "duration_sec": 38,
-      "views": 620,
+      "views": 621,
       "likes": 3,
       "comments": 0,
       "privacy_status": "public",
