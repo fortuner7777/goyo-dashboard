@@ -479,6 +479,15 @@
       <div id="strategyTags" style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;"></div>
     </section>
 
+    <section class="section" id="benchmarkSection" style="display:none;border-color:rgba(126,200,164,0.28);">
+      <div class="section-head" style="margin-bottom:10px;">
+        <h2 class="section-title" style="color:var(--jade);">Agent 1 · 외부 떡상 벤치마킹 TOP</h2>
+        <span id="benchmarkUpdated" style="font-size:0.72rem;color:var(--muted);"></span>
+      </div>
+      <div id="benchmarkSummary" style="font-size:0.8rem;line-height:1.55;padding:10px 12px;border-radius:11px;background:rgba(126,200,164,0.08);border:1px solid rgba(126,200,164,0.2);color:var(--text);margin-bottom:10px;"></div>
+      <div class="video-list" id="benchmarkList"></div>
+    </section>
+
     <section class="section">
       <div class="section-head">
         <h2 class="section-title">일별 증감 추이</h2>
@@ -782,6 +791,7 @@
         renderDailyTable();
         renderVideos();
         loadStrategy();
+        loadBenchmarks();
       } catch (err) {
         document.getElementById("updatedAt").textContent = "연결 대기 중";
         document.getElementById("videoList").innerHTML = `<div class="empty-msg">${err.message}</div>`;
@@ -817,6 +827,50 @@
         const wins = (st.winning_patterns || []).map((t) => `<span style="font-size:0.72rem;padding:3px 8px;border-radius:999px;background:rgba(126,209,166,0.12);color:var(--jade);">+ ${escapeHtml(t)}</span>`);
         const avoids = (st.avoid_patterns || []).map((t) => `<span style="font-size:0.72rem;padding:3px 8px;border-radius:999px;background:rgba(232,143,143,0.12);color:var(--rose);">- ${escapeHtml(t)}</span>`);
         tagsEl.innerHTML = [...wins, ...avoids].join("");
+      } catch (_) {}
+    }
+
+    function fmtCompactViews(n) {
+      const num = Number(n || 0);
+      if (num >= 10000) return `${(num / 10000).toFixed(1).replace(/\.0$/, "")}만`;
+      return fmt(num);
+    }
+
+    async function loadBenchmarks() {
+      try {
+        const res = await fetch(`./benchmarks.json?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) return;
+        const bm = await res.json();
+        const items = bm.outliers || [];
+        if (!items.length && !bm.target_worry) return;
+
+        document.getElementById("benchmarkSection").style.display = "block";
+        document.getElementById("benchmarkUpdated").textContent = (bm.updated_at_kst || "").slice(5, 16).replace("T", " ");
+        const formula = bm.winning_hook_formula ? `<span style="display:inline-block;margin-left:6px;font-size:0.7rem;padding:2px 7px;border-radius:999px;background:rgba(126,200,164,0.18);color:var(--jade);">${escapeHtml(bm.winning_hook_formula)}</span>` : "";
+        document.getElementById("benchmarkSummary").innerHTML =
+          `<div style="font-weight:600;margin-bottom:3px;">추출된 핵심 고민${formula}</div>` +
+          `<div style="color:var(--muted);">${escapeHtml(bm.target_worry || "")}</div>`;
+
+        const listEl = document.getElementById("benchmarkList");
+        listEl.innerHTML = items.slice(0, 5).map((v) => `
+          <a class="video-card" href="${escapeHtml(v.url)}" target="_blank" rel="noopener">
+            <div class="thumb-wrap shorts" style="width:62px;height:78px;">
+              ${v.thumbnail ? `<img src="${escapeHtml(v.thumbnail)}" alt="" loading="lazy" />` : ""}
+              <span class="mode-pill" style="color:var(--jade);">${Number(v.outlier_ratio || 0).toFixed(1)}x</span>
+            </div>
+            <div class="video-meta">
+              <div>
+                <h3 class="video-title" style="font-size:0.84rem;">${escapeHtml(v.title)}</h3>
+                <div class="video-source" style="color:var(--muted);">${escapeHtml(v.channel_title)} · 구독 ${fmtCompactViews(v.channel_subscribers)}</div>
+              </div>
+              <div class="video-stats">
+                <span class="views-strong">조회 ${fmtCompactViews(v.view_count)}</span>
+                <span>일 ${fmtCompactViews(Math.round(v.views_per_day || 0))}/일</span>
+                <span>좋아요율 ${Number(v.like_rate || 0).toFixed(1)}%</span>
+              </div>
+            </div>
+          </a>
+        `).join("");
       } catch (_) {}
     }
 
