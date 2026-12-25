@@ -473,6 +473,7 @@
         <span id="strategyUpdated" style="font-size:0.72rem;color:var(--muted);"></span>
       </div>
       <div id="strategyHeadline" style="font-size:0.92rem;font-weight:600;margin-bottom:8px;color:var(--text);"></div>
+      <div id="strategyBadges" style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px;"></div>
       <p id="strategyDiagnosis" style="font-size:0.8rem;line-height:1.55;color:var(--muted);margin:0 0 10px;"></p>
       <div id="strategyDirective" style="font-size:0.8rem;line-height:1.55;padding:10px 12px;border-radius:11px;background:rgba(229,198,135,0.08);border:1px solid rgba(229,198,135,0.2);color:var(--text);"></div>
       <div id="strategyTags" style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;"></div>
@@ -529,8 +530,12 @@
         <div class="progress-fill" id="scriptureBar" style="width: 1%;"></div>
       </div>
       <div class="auto-meta">
-        <span id="shortsSched">쇼츠: 매일 오후 7:00 KST</span>
-        <span id="longSched">롱폼: 일요일 오후 8:00 KST</span>
+        <span id="shortsSched">쇼츠: 매일 밤 9:00 KST</span>
+        <span id="longSched">롱폼: 매주 일요일 밤 10:00 KST</span>
+      </div>
+      <div class="auto-meta" id="pipelineMeta" style="margin-top:6px;padding-top:8px;border-top:1px solid var(--line);font-size:0.73rem;">
+        <span id="voiceMode">음성: Gemini 단일호출 고정 (Sulafat)</span>
+        <span id="strategySync" style="color:var(--jade);">Agent 6 전략 자동 반영 활성</span>
       </div>
     </section>
 
@@ -549,6 +554,15 @@
     let chartInstance = null;
 
     const fmt = (n) => Number(n || 0).toLocaleString("ko-KR");
+
+    function formatDuration(sec) {
+      const s = Math.max(0, Math.round(Number(sec || 0)));
+      if (!s) return "";
+      if (s < 60) return `${s}초`;
+      const m = Math.floor(s / 60);
+      const r = s % 60;
+      return r ? `${m}분 ${r}초` : `${m}분`;
+    }
 
     function formatDeltaPill(el, delta, unit) {
       el.classList.remove("up", "flat", "down");
@@ -674,17 +688,21 @@
       listEl.innerHTML = vids.map((v) => {
         const badge = v.mode === "shorts" ? "쇼츠" : "롱폼";
         const srcText = (v.scripture_sources && v.scripture_sources[0]) ? v.scripture_sources[0] : "";
-        const privTag = v.privacy_status !== "public" ? ` · ${v.privacy_status}` : "";
+        const durLabel = formatDuration(v.duration_sec);
+        const charLabel = v.character_type === "cat" ? "고양이" : (v.character_type === "person" ? "사람" : "");
+        const privTag = v.privacy_status !== "public"
+          ? (v.publish_at_iso ? " · 예약공개" : ` · ${escapeHtml(v.privacy_status)}`)
+          : "";
         return `
           <a class="video-card" href="${v.url}" target="_blank" rel="noopener">
             <div class="thumb-wrap ${v.mode}">
               ${v.thumbnail ? `<img src="${v.thumbnail}" alt="" loading="lazy" />` : ""}
-              <span class="mode-pill">${badge}</span>
+              <span class="mode-pill">${badge}${durLabel ? ` · ${durLabel}` : ""}</span>
             </div>
             <div class="video-meta">
               <div>
                 <h3 class="video-title">${escapeHtml(v.title)}</h3>
-                ${srcText ? `<div class="video-source">${escapeHtml(srcText)}</div>` : ""}
+                ${srcText ? `<div class="video-source">${escapeHtml(srcText)}${charLabel ? ` · ${charLabel}` : ""}</div>` : ""}
               </div>
               <div class="video-stats">
                 <span class="views-strong">조회 ${fmt(v.views)}</span>
@@ -753,6 +771,12 @@
         document.getElementById("scriptureBar").style.width = `${pct}%`;
         document.getElementById("shortsSched").textContent = `쇼츠: ${STATE.automation.shorts_schedule}`;
         document.getElementById("longSched").textContent = `롱폼: ${STATE.automation.longform_schedule}`;
+        if (STATE.automation.voice_mode) {
+          document.getElementById("voiceMode").textContent = `음성: ${STATE.automation.voice_mode}`;
+        }
+        if (STATE.automation.strategy_sync) {
+          document.getElementById("strategySync").textContent = STATE.automation.strategy_sync;
+        }
 
         renderChart();
         renderDailyTable();
@@ -775,9 +799,23 @@
         document.getElementById("strategyDiagnosis").textContent = st.diagnosis || "";
         document.getElementById("strategyDirective").textContent = `다음 편 지침: ${st.next_video_directive || ""}`;
         document.getElementById("strategyUpdated").textContent = (st.updated_at_kst || "").slice(5, 16).replace("T", " ");
+
+        const focusMap = { cat: "고양이 고정", person: "사람 고정", balanced: "고양이·사람 교대" };
+        const focusText = focusMap[st.recommended_character_focus] || st.recommended_character_focus || "자동";
+        const badges = [];
+        badges.push(`<span style="font-size:0.72rem;padding:3px 9px;border-radius:999px;background:rgba(230,199,130,0.14);color:var(--gold);border:1px solid rgba(230,199,130,0.28);">캐릭터: ${escapeHtml(focusText)}</span>`);
+        if (st.recommended_duration_sec) {
+          badges.push(`<span style="font-size:0.72rem;padding:3px 9px;border-radius:999px;background:rgba(230,199,130,0.10);color:var(--text);border:1px solid var(--line);">목표 길이: ${escapeHtml(st.recommended_duration_sec)}</span>`);
+        }
+        const m = st.metrics || {};
+        if (m.cat_avg_views != null && m.person_avg_views != null) {
+          badges.push(`<span style="font-size:0.72rem;padding:3px 9px;border-radius:999px;background:var(--surface-soft);color:var(--muted);border:1px solid var(--line);">평균 조회 고양이 ${fmt(Math.round(m.cat_avg_views))} vs 사람 ${fmt(Math.round(m.person_avg_views))}</span>`);
+        }
+        document.getElementById("strategyBadges").innerHTML = badges.join("");
+
         const tagsEl = document.getElementById("strategyTags");
-        const wins = (st.winning_patterns || []).map((t) => `<span style="font-size:0.72rem;padding:3px 8px;border-radius:999px;background:rgba(126,209,166,0.12);color:var(--jade);">+ ${t}</span>`);
-        const avoids = (st.avoid_patterns || []).map((t) => `<span style="font-size:0.72rem;padding:3px 8px;border-radius:999px;background:rgba(232,143,143,0.12);color:var(--rose);">- ${t}</span>`);
+        const wins = (st.winning_patterns || []).map((t) => `<span style="font-size:0.72rem;padding:3px 8px;border-radius:999px;background:rgba(126,209,166,0.12);color:var(--jade);">+ ${escapeHtml(t)}</span>`);
+        const avoids = (st.avoid_patterns || []).map((t) => `<span style="font-size:0.72rem;padding:3px 8px;border-radius:999px;background:rgba(232,143,143,0.12);color:var(--rose);">- ${escapeHtml(t)}</span>`);
         tagsEl.innerHTML = [...wins, ...avoids].join("");
       } catch (_) {}
     }

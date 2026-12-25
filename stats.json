@@ -1,21 +1,23 @@
 {
-  "updated_at_kst": "2026-12-25 15:13 KST",
+  "updated_at_kst": "2026-12-25 21:37 KST",
   "channel": {
     "id": "UCI7BTquSg9OAoG6SMdoMA8g",
     "name": "고요의 한 문장",
     "handle": "@goyo_oneline",
     "url": "https://www.youtube.com/channel/UCI7BTquSg9OAoG6SMdoMA8g",
     "subscribers": 13,
-    "total_views": 2451,
-    "video_count": 12,
+    "total_views": 2458,
+    "video_count": 13,
     "today_sub_delta": 0,
-    "today_view_delta": 69
+    "today_view_delta": 76
   },
   "automation": {
-    "used_scriptures": 11,
+    "used_scriptures": 12,
     "total_scriptures": 100,
-    "shorts_schedule": "매일 오후 7:00 KST",
-    "longform_schedule": "매주 일요일 오후 8:00 KST"
+    "shorts_schedule": "매일 밤 9:00 KST",
+    "longform_schedule": "매주 일요일 밤 10:00 KST",
+    "voice_mode": "Gemini 단일호출 고정 (Sulafat)",
+    "strategy_sync": "Agent 6 전략 자동 반영 활성"
   },
   "daily_snapshots": [
     {
@@ -85,13 +87,31 @@
     {
       "date": "2026-12-25",
       "subscribers": 13,
-      "views": 2451,
-      "videos": 12,
+      "views": 2458,
+      "videos": 13,
       "sub_delta": 0,
-      "view_delta": 69
+      "view_delta": 76
     }
   ],
   "videos": [
+    {
+      "video_id": "uBniW891BvE",
+      "title": "여럿이어도 문득 밀려오는 쓸쓸함, 그 마음의 결을 만지는 법 #불교명언",
+      "mode": "shorts",
+      "duration_sec": 40,
+      "views": 6,
+      "likes": 2,
+      "comments": 0,
+      "privacy_status": "public",
+      "publish_at_iso": "2026-12-25T12:00:00Z",
+      "published_at_kst": "2026-12-25 21:00",
+      "thumbnail": "https://i.ytimg.com/vi/uBniW891BvE/hqdefault.jpg",
+      "url": "https://youtube.com/shorts/uBniW891BvE",
+      "scripture_sources": [
+        "법구경(法句經) 제5장 우품 제61게"
+      ],
+      "character_type": "person"
+    },
     {
       "video_id": "N3Rej7FIQeM",
       "title": "관계에 지쳐 홀로 마음의 문을 닫아버리는 밤",
@@ -101,28 +121,32 @@
       "likes": 2,
       "comments": 0,
       "privacy_status": "public",
+      "publish_at_iso": "2026-12-24T12:00:00Z",
       "published_at_kst": "2026-12-24 21:00",
       "thumbnail": "https://i.ytimg.com/vi/N3Rej7FIQeM/hqdefault.jpg",
       "url": "https://youtube.com/shorts/N3Rej7FIQeM",
       "scripture_sources": [
         "법구경(法句經) 제12장 자기품 제165게"
-      ]
+      ],
+      "character_type": "cat"
     },
     {
       "video_id": "uAa7cfM3j2Y",
       "title": "애써 마음을 다잡으려 할수록 조급해지는 밤",
       "mode": "shorts",
       "duration_sec": 43,
-      "views": 13,
-      "likes": 1,
+      "views": 14,
+      "likes": 2,
       "comments": 0,
       "privacy_status": "public",
+      "publish_at_iso": "2026-12-23T12:00:00Z",
       "published_at_kst": "2026-12-23 21:00",
       "thumbnail": "https://i.ytimg.com/vi/uAa7cfM3j2Y/hqdefault.jpg",
       "url": "https://youtube.com/shorts/uAa7cfM3j2Y",
       "scripture_sources": [
         "법구경(法句經) 제8장 천품 제103게"
-      ]
+      ],
+      "character_type": "person"
     },
     {
       "video_id": "r0Sw2n-Zi7U",
@@ -133,12 +157,14 @@
       "likes": 2,
       "comments": 0,
       "privacy_status": "public",
+      "publish_at_iso": "2026-12-22T12:00:00Z",
       "published_at_kst": "2026-12-22 21:00",
       "thumbnail": "https://i.ytimg.com/vi/r0Sw2n-Zi7U/hqdefault.jpg",
       "url": "https://youtube.com/shorts/r0Sw2n-Zi7U",
       "scripture_sources": [
         "상응부(상윳따 니까야) 불의 비유 경 · SN 46.53"
-      ]
+      ],
+      "character_type": "cat"
     },
     {
       "video_id": "Gm0cURM9thY",
@@ -149,6 +175,7 @@
       "likes": 2,
       "comments": 0,
       "privacy_status": "public",
+      "publish_at_iso": "2026-12-22T13:00:00Z",
       "published_at_kst": "2026-12-22 12:28",
       "thumbnail": "https://i.ytimg.com/vi/Gm0cURM9thY/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Gm0cURM9thY",
@@ -158,7 +185,8 @@
         "중아함경(맛지마 니까야) 하룻밤의 현자 경",
         "법구경(法句經) 제1장 쌍요품 제1게",
         "숫타니파타(Sutta Nipata) 무소의 뿔 경"
-      ]
+      ],
+      "character_type": ""
     },
     {
       "video_id": "-ofmUqvqpg8",
@@ -169,12 +197,14 @@
       "likes": 2,
       "comments": 1,
       "privacy_status": "public",
+      "publish_at_iso": "",
       "published_at_kst": "2026-12-21 19:42",
       "thumbnail": "https://i.ytimg.com/vi/-ofmUqvqpg8/hqdefault.jpg",
       "url": "https://youtube.com/shorts/-ofmUqvqpg8",
       "scripture_sources": [
         "숫타니파타(Sutta Nipata) 무소의 뿔 경"
-      ]
+      ],
+      "character_type": "person"
     },
     {
       "video_id": "JQqMzfgjcFY",
@@ -185,12 +215,14 @@
       "likes": 18,
       "comments": 0,
       "privacy_status": "public",
+      "publish_at_iso": "2026-12-21T12:00:00Z",
       "published_at_kst": "2026-12-20 23:20",
       "thumbnail": "https://i.ytimg.com/vi/JQqMzfgjcFY/hqdefault.jpg",
       "url": "https://youtube.com/shorts/JQqMzfgjcFY",
       "scripture_sources": [
         "법구경(法句經) 제1장 쌍요품 제1게"
-      ]
+      ],
+      "character_type": "cat"
     },
     {
       "video_id": "zV1YsOFCurw",
@@ -201,12 +233,14 @@
       "likes": 3,
       "comments": 0,
       "privacy_status": "public",
+      "publish_at_iso": "2026-12-20T12:00:00Z",
       "published_at_kst": "2026-12-19 21:00",
       "thumbnail": "https://i.ytimg.com/vi/zV1YsOFCurw/hqdefault.jpg",
       "url": "https://youtube.com/shorts/zV1YsOFCurw",
       "scripture_sources": [
         "중아함경(맛지마 니까야) 하룻밤의 현자 경"
-      ]
+      ],
+      "character_type": "person"
     },
     {
       "video_id": "aK-VFk6QcEk",
@@ -217,12 +251,14 @@
       "likes": 1,
       "comments": 0,
       "privacy_status": "public",
+      "publish_at_iso": "2026-12-19T12:00:00Z",
       "published_at_kst": "2026-12-18 22:37",
       "thumbnail": "https://i.ytimg.com/vi/aK-VFk6QcEk/hqdefault.jpg",
       "url": "https://youtube.com/shorts/aK-VFk6QcEk",
       "scripture_sources": [
         "법구경(法句經) 제12장 자기품 제160게"
-      ]
+      ],
+      "character_type": "cat"
     },
     {
       "video_id": "dK53Iq9tWXk",
@@ -233,12 +269,14 @@
       "likes": 1,
       "comments": 0,
       "privacy_status": "public",
+      "publish_at_iso": "2026-12-18T12:00:00Z",
       "published_at_kst": "2026-12-18 21:00",
       "thumbnail": "https://i.ytimg.com/vi/dK53Iq9tWXk/hqdefault.jpg",
       "url": "https://youtube.com/shorts/dK53Iq9tWXk",
       "scripture_sources": [
         "증지부(앙굿따라 니까야) 세상의 여덟 가지 바람"
-      ]
+      ],
+      "character_type": "person"
     },
     {
       "video_id": "nbMSXya0o-g",
@@ -249,12 +287,14 @@
       "likes": 3,
       "comments": 0,
       "privacy_status": "public",
+      "publish_at_iso": "",
       "published_at_kst": "2026-12-17 15:08",
       "thumbnail": "https://i.ytimg.com/vi/nbMSXya0o-g/hqdefault.jpg",
       "url": "https://youtube.com/shorts/nbMSXya0o-g",
       "scripture_sources": [
         "법구경(法句經) 제9장 악품 제121게"
-      ]
+      ],
+      "character_type": "cat"
     },
     {
       "video_id": "aJP-KvqcJNc",
@@ -265,12 +305,14 @@
       "likes": 6,
       "comments": 2,
       "privacy_status": "public",
+      "publish_at_iso": "",
       "published_at_kst": "2026-12-17 13:22",
       "thumbnail": "https://i.ytimg.com/vi/aJP-KvqcJNc/hqdefault.jpg",
       "url": "https://youtube.com/shorts/aJP-KvqcJNc",
       "scripture_sources": [
         "중부(MN 21) 톱의 비유 경"
-      ]
+      ],
+      "character_type": ""
     },
     {
       "video_id": "C5HDR0WKzQs",
@@ -281,12 +323,14 @@
       "likes": 7,
       "comments": 2,
       "privacy_status": "public",
+      "publish_at_iso": "",
       "published_at_kst": "2026-12-17 12:57",
       "thumbnail": "https://i.ytimg.com/vi/C5HDR0WKzQs/hqdefault.jpg",
       "url": "https://youtube.com/shorts/C5HDR0WKzQs",
       "scripture_sources": [
         "숫타니파타(Sn 1.8) 자애경 제144게"
-      ]
+      ],
+      "character_type": ""
     }
   ]
 }
