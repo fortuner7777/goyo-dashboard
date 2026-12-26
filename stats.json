@@ -1,15 +1,15 @@
 {
-  "updated_at_kst": "2026-12-26 22:15 KST",
+  "updated_at_kst": "2026-12-27 03:55 KST",
   "channel": {
     "id": "UCI7BTquSg9OAoG6SMdoMA8g",
     "name": "고요의 한 문장",
     "handle": "@goyo_oneline",
     "url": "https://www.youtube.com/channel/UCI7BTquSg9OAoG6SMdoMA8g",
     "subscribers": 13,
-    "total_views": 2777,
+    "total_views": 2851,
     "video_count": 14,
     "today_sub_delta": 0,
-    "today_view_delta": 264
+    "today_view_delta": 74
   },
   "automation": {
     "used_scriptures": 13,
@@ -99,6 +99,14 @@
       "videos": 14,
       "sub_delta": 0,
       "view_delta": 264
+    },
+    {
+      "date": "2026-12-27",
+      "subscribers": 13,
+      "views": 2851,
+      "videos": 14,
+      "sub_delta": 0,
+      "view_delta": 74
     }
   ],
   "videos": [
@@ -107,8 +115,8 @@
       "title": "관계에 지쳐 홀로 문을 잠가버린 밤에",
       "mode": "shorts",
       "duration_sec": 34,
-      "views": 1,
-      "likes": 0,
+      "views": 72,
+      "likes": 2,
       "comments": 0,
       "privacy_status": "public",
       "publish_at_iso": "2026-12-26T12:00:00Z",
@@ -125,7 +133,7 @@
       "title": "여럿이어도 문득 밀려오는 쓸쓸함, 그 마음의 결을 만지는 법 #불교명언",
       "mode": "shorts",
       "duration_sec": 40,
-      "views": 314,
+      "views": 317,
       "likes": 5,
       "comments": 0,
       "privacy_status": "public",
