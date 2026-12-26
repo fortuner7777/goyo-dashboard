@@ -1,15 +1,15 @@
 {
-  "updated_at_kst": "2026-12-26 09:07 KST",
+  "updated_at_kst": "2026-12-26 15:00 KST",
   "channel": {
     "id": "UCI7BTquSg9OAoG6SMdoMA8g",
     "name": "고요의 한 문장",
     "handle": "@goyo_oneline",
     "url": "https://www.youtube.com/channel/UCI7BTquSg9OAoG6SMdoMA8g",
     "subscribers": 13,
-    "total_views": 2772,
+    "total_views": 2776,
     "video_count": 13,
     "today_sub_delta": 0,
-    "today_view_delta": 259
+    "today_view_delta": 263
   },
   "automation": {
     "used_scriptures": 12,
@@ -95,10 +95,10 @@
     {
       "date": "2026-12-26",
       "subscribers": 13,
-      "views": 2772,
+      "views": 2776,
       "videos": 13,
       "sub_delta": 0,
-      "view_delta": 259
+      "view_delta": 263
     }
   ],
   "videos": [
@@ -125,7 +125,7 @@
       "title": "관계에 지쳐 홀로 마음의 문을 닫아버리는 밤",
       "mode": "shorts",
       "duration_sec": 38,
-      "views": 68,
+      "views": 72,
       "likes": 3,
       "comments": 0,
       "privacy_status": "public",
