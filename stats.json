@@ -1,18 +1,18 @@
 {
-  "updated_at_kst": "2026-12-26 15:00 KST",
+  "updated_at_kst": "2026-12-26 22:15 KST",
   "channel": {
     "id": "UCI7BTquSg9OAoG6SMdoMA8g",
     "name": "고요의 한 문장",
     "handle": "@goyo_oneline",
     "url": "https://www.youtube.com/channel/UCI7BTquSg9OAoG6SMdoMA8g",
     "subscribers": 13,
-    "total_views": 2776,
-    "video_count": 13,
+    "total_views": 2777,
+    "video_count": 14,
     "today_sub_delta": 0,
-    "today_view_delta": 263
+    "today_view_delta": 264
   },
   "automation": {
-    "used_scriptures": 12,
+    "used_scriptures": 13,
     "total_scriptures": 100,
     "shorts_schedule": "매일 밤 9:00 KST",
     "longform_schedule": "매주 일요일 밤 10:00 KST",
@@ -95,13 +95,31 @@
     {
       "date": "2026-12-26",
       "subscribers": 13,
-      "views": 2776,
-      "videos": 13,
+      "views": 2777,
+      "videos": 14,
       "sub_delta": 0,
-      "view_delta": 263
+      "view_delta": 264
     }
   ],
   "videos": [
+    {
+      "video_id": "3FYXbNy4HmQ",
+      "title": "관계에 지쳐 홀로 문을 잠가버린 밤에",
+      "mode": "shorts",
+      "duration_sec": 34,
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "privacy_status": "public",
+      "publish_at_iso": "2026-12-26T12:00:00Z",
+      "published_at_kst": "2026-12-26 21:00",
+      "thumbnail": "https://i.ytimg.com/vi/3FYXbNy4HmQ/hqdefault.jpg",
+      "url": "https://youtube.com/shorts/3FYXbNy4HmQ",
+      "scripture_sources": [
+        "법구경(法句經) 제4장 화품 제50게"
+      ],
+      "character_type": "cat"
+    },
     {
       "video_id": "uBniW891BvE",
       "title": "여럿이어도 문득 밀려오는 쓸쓸함, 그 마음의 결을 만지는 법 #불교명언",
