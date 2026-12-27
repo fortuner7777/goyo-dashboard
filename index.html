@@ -715,6 +715,7 @@
               </div>
               <div class="video-stats">
                 <span class="views-strong">조회 ${fmt(v.views)}</span>
+                ${v.avg_view_pct != null ? `<span style="color:var(--gold);">지속률 ${Number(v.avg_view_pct).toFixed(0)}%</span>` : ""}
                 <span>좋아요 ${fmt(v.likes)}</span>
                 <span>댓글 ${fmt(v.comments)}</span>
                 <span>${(v.published_at_kst || "").slice(5, 10)}${privTag}</span>

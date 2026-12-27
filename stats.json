@@ -1,18 +1,23 @@
 {
-  "updated_at_kst": "2026-12-27 11:39 KST",
+  "updated_at_kst": "2026-12-27 19:24 KST",
   "channel": {
     "id": "UCI7BTquSg9OAoG6SMdoMA8g",
     "name": "고요의 한 문장",
     "handle": "@goyo_oneline",
     "url": "https://www.youtube.com/channel/UCI7BTquSg9OAoG6SMdoMA8g",
     "subscribers": 13,
-    "total_views": 2856,
-    "video_count": 14,
+    "total_views": 2860,
+    "video_count": 15,
     "today_sub_delta": 0,
-    "today_view_delta": 79
+    "today_view_delta": 83
+  },
+  "analytics": {
+    "enabled": false,
+    "status": "scope_required",
+    "note": "python -m src.auth_setup 재실행 후 GitHub Secret(YOUTUBE_REFRESH_TOKEN) 갱신 + GCP YouTube Analytics API 활성화 시 시청 지속률이 자동 수집됩니다."
   },
   "automation": {
-    "used_scriptures": 13,
+    "used_scriptures": 14,
     "total_scriptures": 100,
     "shorts_schedule": "매일 밤 9:00 KST",
     "longform_schedule": "매주 일요일 밤 10:00 KST",
@@ -103,19 +108,37 @@
     {
       "date": "2026-12-27",
       "subscribers": 13,
-      "views": 2856,
-      "videos": 14,
+      "views": 2860,
+      "videos": 15,
       "sub_delta": 0,
-      "view_delta": 79
+      "view_delta": 83
     }
   ],
   "videos": [
+    {
+      "video_id": "VQYUYw7oL2c",
+      "title": "퇴근길 지하철 창가에서 내일이 두려워질 때 #불교명언",
+      "mode": "shorts",
+      "duration_sec": 48,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "privacy_status": "private",
+      "publish_at_iso": "2026-12-27T12:00:00Z",
+      "published_at_kst": "2026-12-27 17:53",
+      "thumbnail": "https://i9.ytimg.com/vi/VQYUYw7oL2c/hqdefault.jpg?sqp=CNDMw9kG&rs=AOn4CLCvJM5mRjtVvwvO7GP8e4AhTkoVzA",
+      "url": "https://youtube.com/shorts/VQYUYw7oL2c",
+      "scripture_sources": [
+        "법구경(法句經) 제3장 심품 제35게"
+      ],
+      "character_type": "cat"
+    },
     {
       "video_id": "3FYXbNy4HmQ",
       "title": "관계에 지쳐 홀로 문을 잠가버린 밤에",
       "mode": "shorts",
       "duration_sec": 34,
-      "views": 77,
+      "views": 81,
       "likes": 3,
       "comments": 0,
       "privacy_status": "public",

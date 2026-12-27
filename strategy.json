@@ -1,24 +1,25 @@
 {
-  "updated_at_kst": "2026-12-27T07:50:17+09:00",
+  "updated_at_kst": "2026-12-27T19:25:03+09:00",
   "analyzed_video_count": 14,
-  "headline": "고양이 캐릭터와 법구경 조합이 조회수를 견인합니다",
-  "diagnosis": "조회수 1,121회를 기록한 1위 영상은 '고양이 캐릭터'와 '법구경' 조합 및 '새벽' 감성 제목으로 압도적 성과를 낸 반면, 하위 영상들은 복잡한 경전 출처와 낮은 대중성을 보여 대조를 이루었습니다.",
+  "headline": "고양이 캐릭터와 37~41초 길의 감성 심리 명언이 핵심 승기입니다",
+  "diagnosis": "조회수 TOP 3 영상(평균 219.3회)은 '법구경' 등 직관적 경전과 'cat' 캐릭터, 38~39초의 최적 길이를 확보해 유입을 극대화했습니다. 반면 BOTTOM 3 영상은 앙굿따라 니까야 등 복잡한 출처나 과도한 길이로 인해 알고리즘 선택을 받지 못했습니다.",
   "winning_patterns": [
-    "고양이 캐릭터(cat) 활용 영상의 높은 평균 조회수",
-    "법구경 및 대중적인 심리 위로형 경전 인용",
-    "새벽, 밤 등 감성적이고 직관적인 타이틀 구성"
+    "법구경 등 직관적인 경전 문구 활용",
+    "37~41초의 완주율 최적화 길이 준수",
+    "새벽 감성을 자극하는 고양이(cat) 및 공감형 캐릭터 조합"
   ],
   "avoid_patterns": [
-    "상응부, 증지부 등 일반 시청자에게 생소한 니까야 출처 표기",
-    "무기력이나 과도한 자책을 유도하는 좁은 타겟팅 타이틀"
+    "지나치게 학술적이거나 복잡한 니까야 출처 표기",
+    "42초를 초과하는 과도한 호흡의 편집"
   ],
-  "next_video_directive": "Agent 1은 '새벽'과 '밤'을 키워드로 한 대중적 심리 위로 주제를 발굴하고, Agent 2는 복잡한 니까야 출처 대신 '법구경' 위주의 원문을 선택하세요. 시각 캐릭터는 고양이(cat)를 전면 배치하여 몰입도를 높여야 합니다.",
-  "recommended_duration_sec": "38~50초",
-  "recommended_character_focus": "cat",
+  "next_video_directive": "Agent 1은 새벽 과생각이나 감정 소진을 다룰 수 있는 보편적 주제를 발굴하고, Agent 2는 법구경 기반의 38초 내외 대본을 작성하세요. 캐릭터는 특정 성향에 치우치지 않고 balanced 형태로 배치하여 알고리즘 반응을 넓히십시오.",
+  "recommended_duration_sec": "37~41초",
+  "recommended_character_focus": "balanced",
   "metrics": {
-    "total_shorts": 12,
-    "avg_shorts_views": 230.8,
-    "cat_avg_views": 290.4,
+    "total_shorts": 13,
+    "avg_shorts_views": 219.3,
+    "avg_retention_pct": null,
+    "cat_avg_views": 255.5,
     "person_avg_views": 206.2,
     "top_video_title": "새벽 두 시, 멈추지 않는 생각에 지칠 때",
     "top_video_views": 1121
