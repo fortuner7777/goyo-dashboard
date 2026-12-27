@@ -1,15 +1,15 @@
 {
-  "updated_at_kst": "2026-12-27 19:24 KST",
+  "updated_at_kst": "2026-12-28 02:25 KST",
   "channel": {
     "id": "UCI7BTquSg9OAoG6SMdoMA8g",
     "name": "고요의 한 문장",
     "handle": "@goyo_oneline",
     "url": "https://www.youtube.com/channel/UCI7BTquSg9OAoG6SMdoMA8g",
     "subscribers": 13,
-    "total_views": 2860,
-    "video_count": 15,
+    "total_views": 2882,
+    "video_count": 17,
     "today_sub_delta": 0,
-    "today_view_delta": 83
+    "today_view_delta": 22
   },
   "analytics": {
     "enabled": false,
@@ -112,21 +112,73 @@
       "videos": 15,
       "sub_delta": 0,
       "view_delta": 83
+    },
+    {
+      "date": "2026-12-28",
+      "subscribers": 13,
+      "views": 2882,
+      "videos": 17,
+      "sub_delta": 0,
+      "view_delta": 22
     }
   ],
   "videos": [
+    {
+      "video_id": "gvaj78R4AYk",
+      "title": "불 꺼진 침상, 꼬리를 물며 퍼지던 생각의 타래가 조용히 풀어질 때",
+      "mode": "longform",
+      "duration_sec": 440,
+      "views": 1,
+      "likes": 1,
+      "comments": 0,
+      "privacy_status": "public",
+      "publish_at_iso": "2026-12-28T13:00:00Z",
+      "published_at_kst": "2026-12-27 22:47",
+      "thumbnail": "https://i.ytimg.com/vi/gvaj78R4AYk/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=gvaj78R4AYk",
+      "scripture_sources": [
+        "법구경(法句經) 제8장 천품 제103게",
+        "법구경(法句經) 제12장 자기품 제165게",
+        "법구경(法句經) 제5장 우품 제61게",
+        "법구경(法句經) 제4장 화품 제50게",
+        "법구경(法句經) 제3장 심품 제35게"
+      ],
+      "character_type": ""
+    },
+    {
+      "video_id": "uJl5p5ADBiE",
+      "title": "낮에 한 말실수와 남의 시선이 밤새 괴롭힐 때 들으세요 | 잠들기 전 마음을 맑히는 법구경 낭",
+      "mode": "longform",
+      "duration_sec": 631,
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "privacy_status": "private",
+      "publish_at_iso": "2026-12-27T13:00:00Z",
+      "published_at_kst": "2026-12-27 22:00",
+      "thumbnail": "https://i9.ytimg.com/vi/uJl5p5ADBiE/hqdefault.jpg?sqp=COyTxdkG&rs=AOn4CLBa66lZ8X-LjAigb3ouyGyCFwXa2g",
+      "url": "https://www.youtube.com/watch?v=uJl5p5ADBiE",
+      "scripture_sources": [
+        "법구경(法句經) 제8장 천품 제103게",
+        "법구경(法句經) 제12장 자기품 제165게",
+        "법구경(法句經) 제5장 우품 제61게",
+        "법구경(法句經) 제4장 화품 제50게",
+        "법구경(法句經) 제3장 심품 제35게"
+      ],
+      "character_type": ""
+    },
     {
       "video_id": "VQYUYw7oL2c",
       "title": "퇴근길 지하철 창가에서 내일이 두려워질 때 #불교명언",
       "mode": "shorts",
       "duration_sec": 48,
-      "views": 0,
-      "likes": 0,
+      "views": 18,
+      "likes": 3,
       "comments": 0,
-      "privacy_status": "private",
+      "privacy_status": "public",
       "publish_at_iso": "2026-12-27T12:00:00Z",
-      "published_at_kst": "2026-12-27 17:53",
-      "thumbnail": "https://i9.ytimg.com/vi/VQYUYw7oL2c/hqdefault.jpg?sqp=CNDMw9kG&rs=AOn4CLCvJM5mRjtVvwvO7GP8e4AhTkoVzA",
+      "published_at_kst": "2026-12-27 21:00",
+      "thumbnail": "https://i.ytimg.com/vi/VQYUYw7oL2c/hqdefault.jpg",
       "url": "https://youtube.com/shorts/VQYUYw7oL2c",
       "scripture_sources": [
         "법구경(法句經) 제3장 심품 제35게"
@@ -138,7 +190,7 @@
       "title": "관계에 지쳐 홀로 문을 잠가버린 밤에",
       "mode": "shorts",
       "duration_sec": 34,
-      "views": 81,
+      "views": 82,
       "likes": 3,
       "comments": 0,
       "privacy_status": "public",
@@ -376,7 +428,7 @@
       "title": "열심히 살았는데 왜 마음은 공허할까요",
       "mode": "shorts",
       "duration_sec": 52,
-      "views": 147,
+      "views": 148,
       "likes": 7,
       "comments": 2,
       "privacy_status": "public",
