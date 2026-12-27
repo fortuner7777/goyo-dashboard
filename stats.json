@@ -1,15 +1,15 @@
 {
-  "updated_at_kst": "2026-12-28 02:25 KST",
+  "updated_at_kst": "2026-12-28 07:22 KST",
   "channel": {
     "id": "UCI7BTquSg9OAoG6SMdoMA8g",
     "name": "고요의 한 문장",
     "handle": "@goyo_oneline",
     "url": "https://www.youtube.com/channel/UCI7BTquSg9OAoG6SMdoMA8g",
     "subscribers": 13,
-    "total_views": 2882,
+    "total_views": 2893,
     "video_count": 17,
     "today_sub_delta": 0,
-    "today_view_delta": 22
+    "today_view_delta": 33
   },
   "analytics": {
     "enabled": false,
@@ -116,10 +116,10 @@
     {
       "date": "2026-12-28",
       "subscribers": 13,
-      "views": 2882,
+      "views": 2893,
       "videos": 17,
       "sub_delta": 0,
-      "view_delta": 22
+      "view_delta": 33
     }
   ],
   "videos": [
@@ -128,7 +128,7 @@
       "title": "불 꺼진 침상, 꼬리를 물며 퍼지던 생각의 타래가 조용히 풀어질 때",
       "mode": "longform",
       "duration_sec": 440,
-      "views": 1,
+      "views": 2,
       "likes": 1,
       "comments": 0,
       "privacy_status": "public",
@@ -156,7 +156,7 @@
       "privacy_status": "private",
       "publish_at_iso": "2026-12-27T13:00:00Z",
       "published_at_kst": "2026-12-27 22:00",
-      "thumbnail": "https://i9.ytimg.com/vi/uJl5p5ADBiE/hqdefault.jpg?sqp=COyTxdkG&rs=AOn4CLBa66lZ8X-LjAigb3ouyGyCFwXa2g",
+      "thumbnail": "https://i9.ytimg.com/vi/uJl5p5ADBiE/hqdefault.jpg?sqp=CJCextkG&rs=AOn4CLAoO6BhMiM_j5_lc2CVvFfY4WdR0g",
       "url": "https://www.youtube.com/watch?v=uJl5p5ADBiE",
       "scripture_sources": [
         "법구경(法句經) 제8장 천품 제103게",
@@ -172,7 +172,7 @@
       "title": "퇴근길 지하철 창가에서 내일이 두려워질 때 #불교명언",
       "mode": "shorts",
       "duration_sec": 48,
-      "views": 18,
+      "views": 24,
       "likes": 3,
       "comments": 0,
       "privacy_status": "public",
@@ -190,7 +190,7 @@
       "title": "관계에 지쳐 홀로 문을 잠가버린 밤에",
       "mode": "shorts",
       "duration_sec": 34,
-      "views": 82,
+      "views": 86,
       "likes": 3,
       "comments": 0,
       "privacy_status": "public",
