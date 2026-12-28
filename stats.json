@@ -1,15 +1,15 @@
 {
-  "updated_at_kst": "2026-12-28 20:40 KST",
+  "updated_at_kst": "2026-12-29 07:34 KST",
   "channel": {
     "id": "UCI7BTquSg9OAoG6SMdoMA8g",
     "name": "고요의 한 문장",
     "handle": "@goyo_oneline",
     "url": "https://www.youtube.com/channel/UCI7BTquSg9OAoG6SMdoMA8g",
     "subscribers": 13,
-    "total_views": 2905,
+    "total_views": 2948,
     "video_count": 18,
     "today_sub_delta": 0,
-    "today_view_delta": 45
+    "today_view_delta": 43
   },
   "analytics": {
     "enabled": false,
@@ -120,6 +120,14 @@
       "videos": 18,
       "sub_delta": 0,
       "view_delta": 45
+    },
+    {
+      "date": "2026-12-29",
+      "subscribers": 13,
+      "views": 2948,
+      "videos": 18,
+      "sub_delta": 0,
+      "view_delta": 43
     }
   ],
   "videos": [
@@ -128,13 +136,13 @@
       "title": "남들의 빛나는 순간에 마음이 조용히 움츠러들 때 #불교명언",
       "mode": "shorts",
       "duration_sec": 39,
-      "views": 0,
-      "likes": 0,
+      "views": 35,
+      "likes": 1,
       "comments": 0,
-      "privacy_status": "private",
+      "privacy_status": "public",
       "publish_at_iso": "2026-12-28T12:00:00Z",
-      "published_at_kst": "2026-12-28 18:50",
-      "thumbnail": "https://i9.ytimg.com/vi/7TpxyboiVUI/hqdefault.jpg?sqp=CJCVydkG&rs=AOn4CLBdexK2fdIaH43tCFFyIza6MouU0w",
+      "published_at_kst": "2026-12-28 21:00",
+      "thumbnail": "https://i.ytimg.com/vi/7TpxyboiVUI/hqdefault.jpg",
       "url": "https://youtube.com/shorts/7TpxyboiVUI",
       "scripture_sources": [
         "법구경(法句經) 제25장 비구품 제360게"
@@ -146,9 +154,9 @@
       "title": "불 꺼진 침상, 꼬리를 물며 퍼지던 생각의 타래가 조용히 풀어질 때",
       "mode": "longform",
       "duration_sec": 440,
-      "views": 8,
+      "views": 12,
       "likes": 2,
-      "comments": 1,
+      "comments": 2,
       "privacy_status": "public",
       "publish_at_iso": "2026-12-28T13:00:00Z",
       "published_at_kst": "2026-12-27 22:47",
@@ -174,7 +182,7 @@
       "privacy_status": "private",
       "publish_at_iso": "2026-12-27T13:00:00Z",
       "published_at_kst": "2026-12-27 22:00",
-      "thumbnail": "https://i9.ytimg.com/vi/uJl5p5ADBiE/hqdefault.jpg?sqp=CJCVydkG&rs=AOn4CLB7JSOhqaZ7IemN-kTbwY2DAQkx6A",
+      "thumbnail": "https://i9.ytimg.com/vi/uJl5p5ADBiE/hqdefault.jpg?sqp=COjFy9kG&rs=AOn4CLBaicquF8W2le3lUCO4PwZx4831Sw",
       "url": "https://www.youtube.com/watch?v=uJl5p5ADBiE",
       "scripture_sources": [
         "법구경(法句經) 제8장 천품 제103게",
@@ -190,7 +198,7 @@
       "title": "퇴근길 지하철 창가에서 내일이 두려워질 때 #불교명언",
       "mode": "shorts",
       "duration_sec": 48,
-      "views": 27,
+      "views": 28,
       "likes": 3,
       "comments": 0,
       "privacy_status": "public",
@@ -208,7 +216,7 @@
       "title": "관계에 지쳐 홀로 문을 잠가버린 밤에",
       "mode": "shorts",
       "duration_sec": 34,
-      "views": 89,
+      "views": 90,
       "likes": 3,
       "comments": 0,
       "privacy_status": "public",
@@ -226,7 +234,7 @@
       "title": "여럿이어도 문득 밀려오는 쓸쓸함, 그 마음의 결을 만지는 법 #불교명언",
       "mode": "shorts",
       "duration_sec": 40,
-      "views": 317,
+      "views": 318,
       "likes": 5,
       "comments": 0,
       "privacy_status": "public",
@@ -244,7 +252,7 @@
       "title": "관계에 지쳐 홀로 마음의 문을 닫아버리는 밤",
       "mode": "shorts",
       "duration_sec": 38,
-      "views": 72,
+      "views": 73,
       "likes": 3,
       "comments": 0,
       "privacy_status": "public",
