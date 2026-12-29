@@ -1,15 +1,15 @@
 {
-  "updated_at_kst": "2026-12-29 22:37 KST",
+  "updated_at_kst": "2026-12-30 06:15 KST",
   "channel": {
     "id": "UCI7BTquSg9OAoG6SMdoMA8g",
     "name": "고요의 한 문장",
     "handle": "@goyo_oneline",
     "url": "https://www.youtube.com/channel/UCI7BTquSg9OAoG6SMdoMA8g",
     "subscribers": 13,
-    "total_views": 2949,
+    "total_views": 3038,
     "video_count": 19,
     "today_sub_delta": 0,
-    "today_view_delta": 44
+    "today_view_delta": 89
   },
   "analytics": {
     "enabled": false,
@@ -128,6 +128,14 @@
       "videos": 19,
       "sub_delta": 0,
       "view_delta": 44
+    },
+    {
+      "date": "2026-12-30",
+      "subscribers": 13,
+      "views": 3038,
+      "videos": 19,
+      "sub_delta": 0,
+      "view_delta": 89
     }
   ],
   "videos": [
@@ -136,8 +144,8 @@
       "title": "내일 일정이 자꾸 머리를 스칠 때 #불교명언",
       "mode": "shorts",
       "duration_sec": 37,
-      "views": 0,
-      "likes": 1,
+      "views": 89,
+      "likes": 5,
       "comments": 0,
       "privacy_status": "public",
       "publish_at_iso": "2026-12-29T12:00:00Z",
@@ -200,7 +208,7 @@
       "privacy_status": "private",
       "publish_at_iso": "2026-12-27T13:00:00Z",
       "published_at_kst": "2026-12-27 22:00",
-      "thumbnail": "https://i9.ytimg.com/vi/uJl5p5ADBiE/hqdefault.jpg?sqp=CITuztkG&rs=AOn4CLD9j43vOkZgFQ4xqBjD1bet5I5SPQ",
+      "thumbnail": "https://i9.ytimg.com/vi/uJl5p5ADBiE/hqdefault.jpg?sqp=CNTF0NkG&rs=AOn4CLCuIwLDRXXgYnv0B1wKedjmaHpoEg",
       "url": "https://www.youtube.com/watch?v=uJl5p5ADBiE",
       "scripture_sources": [
         "법구경(法句經) 제8장 천품 제103게",
