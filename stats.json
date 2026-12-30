@@ -1,15 +1,15 @@
 {
-  "updated_at_kst": "2026-12-30 10:58 KST",
+  "updated_at_kst": "2026-12-30 18:25 KST",
   "channel": {
     "id": "UCI7BTquSg9OAoG6SMdoMA8g",
     "name": "고요의 한 문장",
     "handle": "@goyo_oneline",
     "url": "https://www.youtube.com/channel/UCI7BTquSg9OAoG6SMdoMA8g",
     "subscribers": 13,
-    "total_views": 3040,
-    "video_count": 19,
+    "total_views": 3041,
+    "video_count": 20,
     "today_sub_delta": 0,
-    "today_view_delta": 91
+    "today_view_delta": 92
   },
   "analytics": {
     "enabled": false,
@@ -17,7 +17,7 @@
     "note": "python -m src.auth_setup 재실행 후 GitHub Secret(YOUTUBE_REFRESH_TOKEN) 갱신 + GCP YouTube Analytics API 활성화 시 시청 지속률이 자동 수집됩니다."
   },
   "automation": {
-    "used_scriptures": 16,
+    "used_scriptures": 17,
     "total_scriptures": 100,
     "shorts_schedule": "매일 밤 9:00 KST",
     "longform_schedule": "매주 일요일 밤 10:00 KST",
@@ -132,19 +132,37 @@
     {
       "date": "2026-12-30",
       "subscribers": 13,
-      "views": 3040,
-      "videos": 19,
+      "views": 3041,
+      "videos": 20,
       "sub_delta": 0,
-      "view_delta": 91
+      "view_delta": 92
     }
   ],
   "videos": [
+    {
+      "video_id": "6huVQwuvAjg",
+      "title": "이불을 고쳐 덮어도 다가올 아침이 서늘하게 짓누를 때 #불교명언",
+      "mode": "shorts",
+      "duration_sec": 35,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "privacy_status": "private",
+      "publish_at_iso": "2026-12-30T12:00:00Z",
+      "published_at_kst": "2026-12-30 18:20",
+      "thumbnail": "https://i9.ytimg.com/vi/6huVQwuvAjg/hqdefault.jpg?sqp=COyb09kG&rs=AOn4CLCZW1TpfgVDKPpqBmQhE62OWCRQdQ",
+      "url": "https://youtube.com/shorts/6huVQwuvAjg",
+      "scripture_sources": [
+        "신심명(信心銘) 승찬 대사"
+      ],
+      "character_type": "cat"
+    },
     {
       "video_id": "Y2F1IYl1oJ0",
       "title": "내일 일정이 자꾸 머리를 스칠 때 #불교명언",
       "mode": "shorts",
       "duration_sec": 37,
-      "views": 91,
+      "views": 92,
       "likes": 5,
       "comments": 0,
       "privacy_status": "public",
@@ -208,7 +226,7 @@
       "privacy_status": "private",
       "publish_at_iso": "2026-12-27T13:00:00Z",
       "published_at_kst": "2026-12-27 22:00",
-      "thumbnail": "https://i9.ytimg.com/vi/uJl5p5ADBiE/hqdefault.jpg?sqp=CPTI0dkG&rs=AOn4CLAYxsSgt9J752yjk4vsqPfc-4h-MA",
+      "thumbnail": "https://i9.ytimg.com/vi/uJl5p5ADBiE/hqdefault.jpg?sqp=COyb09kG&rs=AOn4CLCnRDmbclyZsh6zhWpyP15emyXFQw",
       "url": "https://www.youtube.com/watch?v=uJl5p5ADBiE",
       "scripture_sources": [
         "법구경(法句經) 제8장 천품 제103게",
