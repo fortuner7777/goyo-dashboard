@@ -1,15 +1,15 @@
 {
-  "updated_at_kst": "2026-12-31 02:42 KST",
+  "updated_at_kst": "2026-12-31 08:40 KST",
   "channel": {
     "id": "UCI7BTquSg9OAoG6SMdoMA8g",
     "name": "고요의 한 문장",
     "handle": "@goyo_oneline",
     "url": "https://www.youtube.com/channel/UCI7BTquSg9OAoG6SMdoMA8g",
     "subscribers": 13,
-    "total_views": 3103,
+    "total_views": 3128,
     "video_count": 20,
     "today_sub_delta": 0,
-    "today_view_delta": 62
+    "today_view_delta": 87
   },
   "analytics": {
     "enabled": false,
@@ -140,10 +140,10 @@
     {
       "date": "2026-12-31",
       "subscribers": 13,
-      "views": 3103,
+      "views": 3128,
       "videos": 20,
       "sub_delta": 0,
-      "view_delta": 62
+      "view_delta": 87
     }
   ],
   "videos": [
@@ -152,7 +152,7 @@
       "title": "이불을 고쳐 덮어도 다가올 아침이 서늘하게 짓누를 때 #불교명언",
       "mode": "shorts",
       "duration_sec": 35,
-      "views": 40,
+      "views": 65,
       "likes": 3,
       "comments": 0,
       "privacy_status": "public",
@@ -234,7 +234,7 @@
       "privacy_status": "private",
       "publish_at_iso": "2026-12-27T13:00:00Z",
       "published_at_kst": "2026-12-27 22:00",
-      "thumbnail": "https://i9.ytimg.com/vi/uJl5p5ADBiE/hqdefault.jpg?sqp=CPCD1dkG&rs=AOn4CLBAn9PaTl08zNc59Y2vm9KQVxJj9g",
+      "thumbnail": "https://i9.ytimg.com/vi/uJl5p5ADBiE/hqdefault.jpg?sqp=CNCs1tkG&rs=AOn4CLBf3Tixy6Q-mL5pA78n4F939KvJDg",
       "url": "https://www.youtube.com/watch?v=uJl5p5ADBiE",
       "scripture_sources": [
         "법구경(法句經) 제8장 천품 제103게",
