@@ -1,15 +1,15 @@
 {
-  "updated_at_kst": "2026-12-31 15:34 KST",
+  "updated_at_kst": "2027-01-01 00:21 KST",
   "channel": {
     "id": "UCI7BTquSg9OAoG6SMdoMA8g",
     "name": "고요의 한 문장",
     "handle": "@goyo_oneline",
     "url": "https://www.youtube.com/channel/UCI7BTquSg9OAoG6SMdoMA8g",
     "subscribers": 13,
-    "total_views": 3130,
-    "video_count": 20,
+    "total_views": 3159,
+    "video_count": 21,
     "today_sub_delta": 0,
-    "today_view_delta": 89
+    "today_view_delta": 29
   },
   "analytics": {
     "enabled": false,
@@ -17,7 +17,7 @@
     "note": "python -m src.auth_setup 재실행 후 GitHub Secret(YOUTUBE_REFRESH_TOKEN) 갱신 + GCP YouTube Analytics API 활성화 시 시청 지속률이 자동 수집됩니다."
   },
   "automation": {
-    "used_scriptures": 17,
+    "used_scriptures": 18,
     "total_scriptures": 100,
     "shorts_schedule": "매일 밤 9:00 KST",
     "longform_schedule": "매주 일요일 밤 10:00 KST",
@@ -144,15 +144,41 @@
       "videos": 20,
       "sub_delta": 0,
       "view_delta": 89
+    },
+    {
+      "date": "2027-01-01",
+      "subscribers": 13,
+      "views": 3159,
+      "videos": 21,
+      "sub_delta": 0,
+      "view_delta": 29
     }
   ],
   "videos": [
+    {
+      "video_id": "3PbEAcaCRDc",
+      "title": "불 꺼진 침대에서 오늘 일을 밤새 자책할 때 #불교명언",
+      "mode": "shorts",
+      "duration_sec": 38,
+      "views": 28,
+      "likes": 2,
+      "comments": 0,
+      "privacy_status": "public",
+      "publish_at_iso": "2026-12-31T12:00:00Z",
+      "published_at_kst": "2026-12-31 21:00",
+      "thumbnail": "https://i.ytimg.com/vi/3PbEAcaCRDc/hqdefault.jpg",
+      "url": "https://youtube.com/shorts/3PbEAcaCRDc",
+      "scripture_sources": [
+        "중부(맛지마 니까야) 생각을 가라앉히는 방법 경 · MN 20"
+      ],
+      "character_type": "cat"
+    },
     {
       "video_id": "6huVQwuvAjg",
       "title": "이불을 고쳐 덮어도 다가올 아침이 서늘하게 짓누를 때 #불교명언",
       "mode": "shorts",
       "duration_sec": 35,
-      "views": 66,
+      "views": 67,
       "likes": 4,
       "comments": 0,
       "privacy_status": "public",
@@ -234,7 +260,7 @@
       "privacy_status": "private",
       "publish_at_iso": "2026-12-27T13:00:00Z",
       "published_at_kst": "2026-12-27 22:00",
-      "thumbnail": "https://i9.ytimg.com/vi/uJl5p5ADBiE/hqdefault.jpg?sqp=COjs19kG&rs=AOn4CLB0Q0OzvvQF-yddUdzYCHtsESBgjg",
+      "thumbnail": "https://i9.ytimg.com/vi/uJl5p5ADBiE/hqdefault.jpg?sqp=CKDl2dkG&rs=AOn4CLDqpcWY-ExZiX7eqQ2t4MrhahmDsg",
       "url": "https://www.youtube.com/watch?v=uJl5p5ADBiE",
       "scripture_sources": [
         "법구경(法句經) 제8장 천품 제103게",
