@@ -1,15 +1,15 @@
 {
-  "updated_at_kst": "2027-01-01 20:14 KST",
+  "updated_at_kst": "2027-01-02 03:55 KST",
   "channel": {
     "id": "UCI7BTquSg9OAoG6SMdoMA8g",
     "name": "고요의 한 문장",
     "handle": "@goyo_oneline",
     "url": "https://www.youtube.com/channel/UCI7BTquSg9OAoG6SMdoMA8g",
     "subscribers": 13,
-    "total_views": 3173,
+    "total_views": 3218,
     "video_count": 22,
     "today_sub_delta": 0,
-    "today_view_delta": 43
+    "today_view_delta": 45
   },
   "analytics": {
     "enabled": false,
@@ -152,6 +152,14 @@
       "videos": 22,
       "sub_delta": 0,
       "view_delta": 43
+    },
+    {
+      "date": "2027-01-02",
+      "subscribers": 13,
+      "views": 3218,
+      "videos": 22,
+      "sub_delta": 0,
+      "view_delta": 45
     }
   ],
   "videos": [
@@ -160,13 +168,13 @@
       "title": "눈뜨자마자 한숨부터 나오는 아침에 #불교명언",
       "mode": "shorts",
       "duration_sec": 37,
-      "views": 0,
-      "likes": 0,
+      "views": 43,
+      "likes": 1,
       "comments": 0,
-      "privacy_status": "private",
+      "privacy_status": "public",
       "publish_at_iso": "2027-01-01T12:00:00Z",
-      "published_at_kst": "2027-01-01 18:47",
-      "thumbnail": "https://i9.ytimg.com/vi/WkBAYqBOTXM/hqdefault.jpg?sqp=CIiT3tkG&rs=AOn4CLBWceu6pm5RZx0uadhf9Z0iRUAGzA",
+      "published_at_kst": "2027-01-01 21:00",
+      "thumbnail": "https://i.ytimg.com/vi/WkBAYqBOTXM/hqdefault.jpg",
       "url": "https://youtube.com/shorts/WkBAYqBOTXM",
       "scripture_sources": [
         "금강경(金剛經) 제18분 일체동관분"
@@ -178,7 +186,7 @@
       "title": "불 꺼진 침대에서 오늘 일을 밤새 자책할 때 #불교명언",
       "mode": "shorts",
       "duration_sec": 38,
-      "views": 39,
+      "views": 41,
       "likes": 2,
       "comments": 0,
       "privacy_status": "public",
@@ -278,7 +286,7 @@
       "privacy_status": "private",
       "publish_at_iso": "2026-12-27T13:00:00Z",
       "published_at_kst": "2026-12-27 22:00",
-      "thumbnail": "https://i9.ytimg.com/vi/uJl5p5ADBiE/hqdefault.jpg?sqp=CIiT3tkG&rs=AOn4CLCO0nTZIck2btDBMLVoyhr_e9-Yjw",
+      "thumbnail": "https://i9.ytimg.com/vi/uJl5p5ADBiE/hqdefault.jpg?sqp=CITt39kG&rs=AOn4CLBN9sSmewHxoX_1cXbcP5H4cZDCFQ",
       "url": "https://www.youtube.com/watch?v=uJl5p5ADBiE",
       "scripture_sources": [
         "법구경(法句經) 제8장 천품 제103게",
