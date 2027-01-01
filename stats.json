@@ -1,15 +1,15 @@
 {
-  "updated_at_kst": "2027-01-01 06:53 KST",
+  "updated_at_kst": "2027-01-01 11:47 KST",
   "channel": {
     "id": "UCI7BTquSg9OAoG6SMdoMA8g",
     "name": "고요의 한 문장",
     "handle": "@goyo_oneline",
     "url": "https://www.youtube.com/channel/UCI7BTquSg9OAoG6SMdoMA8g",
     "subscribers": 13,
-    "total_views": 3171,
+    "total_views": 3172,
     "video_count": 21,
     "today_sub_delta": 0,
-    "today_view_delta": 41
+    "today_view_delta": 42
   },
   "analytics": {
     "enabled": false,
@@ -148,10 +148,10 @@
     {
       "date": "2027-01-01",
       "subscribers": 13,
-      "views": 3171,
+      "views": 3172,
       "videos": 21,
       "sub_delta": 0,
-      "view_delta": 41
+      "view_delta": 42
     }
   ],
   "videos": [
@@ -160,7 +160,7 @@
       "title": "불 꺼진 침대에서 오늘 일을 밤새 자책할 때 #불교명언",
       "mode": "shorts",
       "duration_sec": 38,
-      "views": 38,
+      "views": 39,
       "likes": 2,
       "comments": 0,
       "privacy_status": "public",
@@ -260,7 +260,7 @@
       "privacy_status": "private",
       "publish_at_iso": "2026-12-27T13:00:00Z",
       "published_at_kst": "2026-12-27 22:00",
-      "thumbnail": "https://i9.ytimg.com/vi/uJl5p5ADBiE/hqdefault.jpg?sqp=CIic29kG&rs=AOn4CLAr8hWazQ5_52-tMB6HgnS2aOAbMA",
+      "thumbnail": "https://i9.ytimg.com/vi/uJl5p5ADBiE/hqdefault.jpg?sqp=CKym3NkG&rs=AOn4CLDc1Bhr9LFyyT9v3CWQCMtlDjT7-A",
       "url": "https://www.youtube.com/watch?v=uJl5p5ADBiE",
       "scripture_sources": [
         "법구경(法句經) 제8장 천품 제103게",
